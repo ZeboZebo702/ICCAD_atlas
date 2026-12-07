@@ -161,7 +161,7 @@ def main():
         added[year].append(f"# added (not in dblp): {title} ({note})")
     for year in sorted(rows):
         lines = [f"# ICCAD {year}",
-                 "# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)",
+                 "# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-07)",
                  "# All papers of the proceedings as dblp lists them, in the order of their first pages.",
                  "# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.",
                  f"# Left out: {skipped[year]} records with no authors."] + added[year]
