@@ -1,8 +1,15 @@
 # ICCAD 1993
-# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-07)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
 # GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
+# added (not in dblp): A timing driven N-way chip and multi-chip partitioner (missing in dblp (checked against Crossref 2026-12-07))
+# added (not in dblp): Wire Length And Delay Minimization In General Clock Net Routing (missing in dblp: dblp gives pages 544-583 to the paper before it)
+# added (not in dblp): Skew And Delay Optimization For Reliable Buffered Clock Trees (missing in dblp (as above))
+# added (not in dblp): Delay Minimization For Zero-skew Routing (missing in dblp (as above))
+# added (not in dblp): How To Do Weighted Random Testing For Bist? (missing in dblp (as above))
+# added (not in dblp): An Efficient Bist Scheme Based On Reseeding Of Multiple Polynomial Linear Feedback Shift Registers (missing in dblp (as above))
+# added (not in dblp): Cellular Automata Synthesis Based On Precomputed Test Vectors For Built-in Self-test (missing in dblp (as above))
 New methods for parallel pattern fast fault simulation for synchronous sequential circuits | Mehrdad Mojtahedi {Mehrdad Mojtahedi Dblpbixebai}; Walter Geisselhardt {Walter Geisselhardt Dblpacxbicg}
 Fault behavior dictionary for simulation of device-level transients | Gwan S. Choi {Gwan S. Choi Dblpcxgwanchoi}; Ravishankar K. Iyer {Ravishankar K. Iyer Dblpixravishankarkiyer}; Daniel G. Saab {Daniel G. Saab Dblpeexfffh}
 New methods of improving parallel fault simulation in synchronous sequential circuits | Hyung Ki Lee {Hyung Ki Lee Dblpbbxbjgf}; Dong Sam Ha {Dong Sam Ha Dblpfcxbfbh}
@@ -44,6 +51,7 @@ A unified algorithm for gate sizing and clock skew optimization to minimize sequ
 Efficient estimation of dynamic power consumption under a real delay model | Chi-Ying Tsui {Chi-Ying Tsui Dblpcgxbhdh}; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}; Alvin M. Despain {Alvin M. Despain Dblpfaxdidc}
 Architecture and routability analysis for row-based FPGAs | Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}; Bahman S. Nobandegani {Bahman S. Nobandegani Dblpdcxedda}; Bryan Preas {Bryan Preas Dblpjaxfafc}
 Partitioning with cone structures | Gabriele Saucier {Gabriele Saucier Dblphaxfjab}; Daniel R. Brasen {Daniel R. Brasen Dblpddxhace}; J. P. Hiol {J. P. Hiol Dblpggxbei}
+A timing driven N-way chip and multi-chip partitioner | K. Roy {Kaushik Roy Dblprxkaushikroy}; C. Sechen {Carl Sechen Dblpghxbajh}
 Polynomial algorithms for the synthesis for hazard-free circuits from signal transition graphs | Enric Pastor {Enric Pastor Dblpccxfbbg}; Jordi Cortadella {Jordi Cortadella Dblpjixcja}
 Unifying synchronous/asynchronous state machine synthesis | Kenneth Y. Yun {Kenneth Y. Yun Dblpacxchhe}; David L. Dill {David L. Dill Dblpdxdavidldill}
 Efficient verification of determinate speed-independent circuits | Peter A. Beerel {Peter A. Beerel Dblpcjxgdda}; Jerry R. Burch {Jerry R. Burch Dblpiexbaad}; Teresa H.-Y. Meng {Teresa H.-Y. Meng Dblpmxteresahymeng}
@@ -92,6 +100,12 @@ An ASIP instruction set optimization algorithm with functional module sharing co
 Verification of large synthesized designs | Daniel Brand {Daniel Brand Dblpgaxdcge}
 HANNIBAL: an efficient tool for logic verification based on recursive learning | Wolfgang Kunz {Wolfgang Kunz Dblpgjxehde}
 Probabilistic construction and manipulation of free Boolean diagrams | Amelia Shen {Amelia Shen Dblpddxeiah}; Srinivas Devadas {Srinivas Devadas Dblpbexdjhd}; Abhijit Ghosh {Abhijit Ghosh Dblpbhxdjcf}
+Wire Length And Delay Minimization In General Clock Net Routing | Nan-Chi Chou {Nan-Chi Chou Dblpdaxbhja}; Chung-Kuan Cheng {Chung-Kuan Cheng Dblpcxchungkuancheng}
+Skew And Delay Optimization For Reliable Buffered Clock Trees | S. Pullela {Satyamurthy Pullela Dblpigxbhaj}; N. Menezes {Noel Menezes Dblpfhxecg}; J. Omar; L.T. Pillage {Lawrence T. Pileggi Dblppxlawrencetpileggi}
+Delay Minimization For Zero-skew Routing | M. Edahiro {Masato Edahiro Dblpbcxbdcb}
+How To Do Weighted Random Testing For Bist? | J. Hartmann; G. Kemnitz
+An Efficient Bist Scheme Based On Reseeding Of Multiple Polynomial Linear Feedback Shift Registers | S. Venkataraman {Srikanth Venkataraman Dblpedxbecb}; J. Rajski {Janusz Rajski Dblpfdxgfff}; S. Hellebrand {Sybille Hellebrand Dblpjdxfhjj}; S. Tarnick {Steffen Tarnick Dblpadxfaea}
+Cellular Automata Synthesis Based On Precomputed Test Vectors For Built-in Self-test | S. Boubezari; B. Kaminska {Bozena Kaminska Dblpiixgfhi}
 Tree-based mapping of algorithms to predefined structures | Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}
 Hardware/software resolution of pipeline hazards in pipeline synthesis of instruction set processors | Ing-Jer Huang {Ing-Jer Huang Dblpghxchfi}; Alvin M. Despain {Alvin M. Despain Dblpfaxdidc}
 Rapid prototyping of microprocessor-based systems | Raj S. Mitra {Raj S. Mitra Dblpdcxehfi}; Biswaroop Guha {Biswaroop Guha Dblpihxccda}; Anupam Basu {Anupam Basu Dblpddxbdi}

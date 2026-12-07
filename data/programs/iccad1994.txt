@@ -1,8 +1,20 @@
 # ICCAD 1994
-# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-07)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
 # GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
+# added (not in dblp): Tutorial: Behavioral Synthesis From Research To Production Use (tutorial summary in the front matter)
+# added (not in dblp): Tutorial: Design Solutions And Challenges For Low Power Systems (tutorial summary in the front matter)
+# added (not in dblp): Tutorial: CAD Tools For Mixed-signal Simulation, Synthesis And Layout (tutorial summary in the front matter)
+# added (not in dblp): Tutorial: Digital Circuit Interconnect: Issues, Models, Analysis And Design (tutorial summary in the front matter; "Interconnec" corrected)
+# added (not in dblp): Future Of ICCAD: Teenage Years (front matter)
+# added (not in dblp): CAD Profession: Facts, Trends And Illusions (front matter)
+@talk CAD Profession: Facts, Trends And Illusions | D.D. Gajski {Daniel Gajski Dblpgxdanieldgajski}
+@talk Future Of ICCAD: Teenage Years | D.D. Gajski {Daniel Gajski Dblpgxdanieldgajski}
+@talk Tutorial: Behavioral Synthesis From Research To Production Use | R. Bergamaschi {Reinaldo A. Bergamaschi Dblpedxfjae}; R. Camposano {Raul Camposano Dblpfbxbfab}
+@talk Tutorial: CAD Tools For Mixed-signal Simulation, Synthesis And Layout | G. Gielen {Georges G. E. Gielen Dblphbxdbij}; W. Sansen {Willy M. C. Sansen Dblpiixbcaa}; P. Reynaert
+@talk Tutorial: Design Solutions And Challenges For Low Power Systems | M. Pedram {Massoud Pedram Dblppxmassoudpedram}; J. Rabaey {Jan M. Rabaey Dblprxjmrabaey}
+@talk Tutorial: Digital Circuit Interconnect: Issues, Models, Analysis And Design | I. Young; L. Pillage {Lawrence T. Pileggi Dblppxlawrencetpileggi}; J. Cohn {John M. Cohn Dblpdfxgdh}
 Perturb and simplify: multi-level boolean network optimizer | Shih-Chieh Chang {Shih-Chieh Chang Dblpfhxcddbyb}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}
 Multi-level logic optimization by implication analysis | Wolfgang Kunz {Wolfgang Kunz Dblpgjxehde}; Prem R. Menon {Prem R. Menon Dblpjdxfdee}
 Incremental synthesis | Daniel Brand {Daniel Brand Dblpgaxdcge}; Anthony D. Drumm {Anthony D. Drumm Dblpcixecaj}; Sandip Kundu {Sandip Kundu Dblpiexbdjg}; Prakash Narain {Prakash Narain Dblpgfxiad}

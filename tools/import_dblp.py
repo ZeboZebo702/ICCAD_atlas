@@ -29,6 +29,7 @@ import html
 import pathlib
 import re
 import sys
+import unicodedata
 
 from atlas_lib import DATA, PROGRAMS, name_key, title_key
 
@@ -52,6 +53,36 @@ def code(pid):
     return "Dblp" + "".join(out)
 
 
+def fold(s):
+    s = unicodedata.normalize("NFKD", s)
+    return "".join(c for c in s if not unicodedata.combining(c)).lower()
+
+
+def given_words(name):
+    words = re.findall(r"[^\s.]+", fold(SUFFIX.sub("", name)).replace("-", " "))
+    return words[:-1]
+
+
+def compatible(printed, spelling):
+    """First given names do not contradict: "H. Tian" fits "Huinan Tian", "Hongzheng Tian" does not
+    (middle initials are often misprinted, so they are not compared)."""
+    a, b = (given_words(printed) or [""])[0], (given_words(spelling) or [""])[0]
+    return not a or not b or (a[0] == b[0] and (len(a) == 1 or len(b) == 1 or a == b))
+
+
+def name_keys(name):
+    """Keys to find a printed name among the dblp people: the full name, then surname + all initials,
+    then surname + first initial ("L.T. Pillage" -> pillage|lt, pillage|l)."""
+    name = SUFFIX.sub("", name).strip()
+    words = re.findall(r"[^\s.]+", fold(name).replace("-", " - "))
+    words = [w for w in words if w != "-"]
+    if len(words) < 2:
+        return [fold(name)]
+    sur, given = words[-1], words[:-1]
+    ini = "".join(w[0] for w in given)
+    return [" ".join(words), f"{sur}|{ini}", f"{sur}|{ini[0]}"]
+
+
 def clean_title(t):
     t = html.unescape(t).strip().replace("|", "/")
     t = re.sub(r"\s+", " ", t)
@@ -73,11 +104,13 @@ def main():
     # one id per dblp person, even when papers print the name in two ways:
     # the id is made from the spelling used most often
     spellings = collections.defaultdict(collections.Counter)
+    years_of = collections.defaultdict(set)
     for line in lines:
         for a in html.unescape(line.split("\t")[4]).split(";"):
             if a:
                 name, _, pid = a.rpartition("#")
                 spellings[pid][SUFFIX.sub("", name).strip()] += 1
+                years_of[pid].add(int(line.split("\t")[0]))
     main_name = {pid: sorted(c.items(), key=lambda x: (-x[1], x[0]))[0][0] for pid, c in spellings.items()}
     for line in lines:
         f = line.split("\t")
@@ -105,12 +138,47 @@ def main():
             continue
         m = re.match(r"\d+", pages or "")
         rows[year].append((int(m.group()) if m else 10 ** 6, key, clean_title(title), people, doi))
+    # items that dblp does not list (data/additions.tsv): joined to a dblp person only when exactly one fits
+    # (full name first, then surname + initials, then surname + first initial)
+    index = collections.defaultdict(set)
+    for pid, c in spellings.items():
+        for nm in c:
+            for k in name_keys(nm):
+                index[k].add(pid)
+    added = collections.defaultdict(list)
+    add_path = DATA / "additions.tsv"
+    for line in (add_path.read_text(encoding="utf-8").splitlines() if add_path.exists() else []):
+        if not line.strip() or line.startswith("#"):
+            continue
+        year, kind, title, names, pages, doi, note = line.split("\t")
+        year = int(year)
+        if year not in years:
+            continue
+        people = []
+        for nm in names.split(";"):
+            # only people with an ICCAD paper within 6 years of this one, so that "S. Kong" of 2004
+            # is not taken for a namesake of 2020
+            # and only people whose given names do not contradict the printed ones
+            near = lambda pids: {q for q in pids if any(abs(y - year) <= 6 for y in years_of[q])
+                                 and any(compatible(nm, sp) for sp in spellings[q])}
+            hits = next((near(index[k]) for k in name_keys(nm) if near(index.get(k, ()))), set())
+            if len(hits) == 1:
+                pid = next(iter(hits))
+                full = f"{main_name[pid]} {code(pid)}"
+                people.append(f"{nm} {{{full}}}")
+                pid_of[name_key(full)] = pid
+            else:
+                people.append(nm)
+        m = re.match(r"\d+", pages)
+        kind = "" if kind == "paper" else f"@{kind} "
+        rows[year].append((int(m.group()) if m else 0, "", kind + clean_title(title), people, doi))
+        added[year].append(f"# added (not in dblp): {title} ({note})")
     for year in sorted(rows):
         lines = [f"# ICCAD {year}",
-                 "# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)",
+                 "# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-07)",
                  "# All papers of the proceedings as dblp lists them, in the order of their first pages.",
                  "# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.",
-                 f"# Left out: {skipped[year]} records with no authors."]
+                 f"# Left out: {skipped[year]} records with no authors."] + added[year]
         seen, body = set(), []
         for art, key, title, people, doi in sorted(rows[year]):
             tk = title_key(title)
@@ -118,7 +186,7 @@ def main():
                 lines.append(f"# dblp lists this paper twice, kept once: {title}")
                 continue
             seen.add(tk)
-            kind = "@panel " if PANEL.search(title) else "@keynote " if KEYNOTE.search(title) else ""
+            kind = "" if title.startswith("@") else "@panel " if PANEL.search(title) else "@keynote " if KEYNOTE.search(title) else ""
             body.append(f"{kind}{title} | {'; '.join(people)}")
         lines += body
         (PROGRAMS / f"iccad{year}.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")

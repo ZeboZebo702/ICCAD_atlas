@@ -1,0 +1,27 @@
+# Items of the ICCAD proceedings that dblp does not list, added by hand. Read by tools/import_dblp.py.
+# Columns (TAB): year, kind (paper, keynote, talk, panel), title, people as printed (";"), pages, doi, note
+# Names are written as Crossref gives them; an obvious typo is corrected and said in the note.
+# A person is joined to a dblp person of the atlas only when exactly one fits the name (initials too).
+1993	paper	A timing driven N-way chip and multi-chip partitioner	K. Roy;C. Sechen	240-247	10.1109/ICCAD.1993.580064	missing in dblp (checked against Crossref 2026-12-07)
+1993	paper	Wire Length And Delay Minimization In General Clock Net Routing	Nan-Chi Chou;Chung-Kuan Cheng	552-555	10.1109/ICCAD.1993.580113	missing in dblp: dblp gives pages 544-583 to the paper before it
+1993	paper	Skew And Delay Optimization For Reliable Buffered Clock Trees	S. Pullela;N. Menezes;J. Omar;L.T. Pillage	556-562	10.1109/ICCAD.1993.580114	missing in dblp (as above)
+1993	paper	Delay Minimization For Zero-skew Routing	M. Edahiro	563-566	10.1109/ICCAD.1993.580115	missing in dblp (as above)
+1993	paper	How To Do Weighted Random Testing For Bist?	J. Hartmann;G. Kemnitz	568-571	10.1109/ICCAD.1993.580116	missing in dblp (as above)
+1993	paper	An Efficient Bist Scheme Based On Reseeding Of Multiple Polynomial Linear Feedback Shift Registers	S. Venkataraman;J. Rajski;S. Hellebrand;S. Tarnick	572-577	10.1109/ICCAD.1993.580117	missing in dblp (as above)
+1993	paper	Cellular Automata Synthesis Based On Precomputed Test Vectors For Built-in Self-test	S. Boubezari;B. Kaminska	578-583	10.1109/ICCAD.1993.580118	missing in dblp (as above)
+1994	talk	Tutorial: Behavioral Synthesis From Research To Production Use	R. Bergamaschi;R. Camposano	xxv	10.1109/ICCAD.1994.629728	tutorial summary in the front matter
+1994	talk	Tutorial: Design Solutions And Challenges For Low Power Systems	M. Pedram;J. Rabaey	xxvi	10.1109/ICCAD.1994.629729	tutorial summary in the front matter
+1994	talk	Tutorial: CAD Tools For Mixed-signal Simulation, Synthesis And Layout	G. Gielen;W. Sansen;P. Reynaert	xxvii	10.1109/ICCAD.1994.629730	tutorial summary in the front matter
+1994	talk	Tutorial: Digital Circuit Interconnect: Issues, Models, Analysis And Design	I. Young;L. Pillage;J. Cohn	xxviii	10.1109/ICCAD.1994.629731	tutorial summary in the front matter; "Interconnec" corrected
+1994	talk	Future Of ICCAD: Teenage Years	D.D. Gajski	xxix	10.1109/ICCAD.1994.629732	front matter
+1994	talk	CAD Profession: Facts, Trends And Illusions	D.D. Gajski	xxx	10.1109/ICCAD.1994.629733	front matter
+2004	keynote	Problems or opportunities? Beyond the 90nm frontier	P. Rickert	x	10.1109/ICCAD.2004.1382522	front matter
+2004	talk	Tutorial 1: Best practices in low power design. 1. Power reduction techniques	E. Macii;M. Pedram	xi	10.1109/ICCAD.2004.1382523	front matter; Crossref prints "E. Mocii"
+2004	talk	Tutorial 2: Physical design at 90nm and beyond	A.B. Kahng;P.J. Osler	xii	10.1109/ICCAD.2004.1382524	front matter
+2004	talk	Tutorial 3: Signal integrity and reliability of integrated circuits: practical considerations at 130nm and below	K. Tseng;S.M. Alam	xiii	10.1109/ICCAD.2004.1382525	front matter; "cons erations" corrected
+2004	talk	Tutorial 4: Best practices in low-power design. 2. Industrial power reduction experiences	Vivek De;R. Zafalon	xiv	10.1109/ICCAD.2004.1382526	front matter
+2004	talk	Tutorial 5: Challenges and solutions in the design of high-frequency global clock distributions	P. Restle;K. Shepard	xv	10.1109/ICCAD.2004.1382527	front matter
+2004	talk	Tutorial 6: What's new in algorithms for CAD since you left school?	S. Boyd;S. Sapatnekar	xvi	10.1109/ICCAD.2004.1382528	front matter
+2004	panel	IC design in 65 nm and beyond: evolution or revolution? (Sunday panel)	J. Cohn;U. Fassnacht;J. Kawa;S.B. Nassif;R. Otten;W. Wolf;Y. Zorian	xvii	10.1109/ICCAD.2004.1382529	front matter
+2004	panel	Divine for dollars (Monday panel)	S. Kong;S.C. Goldstein;M. McDermott;B. Nikolic;K. Pister;S. Teig	xviii	10.1109/ICCAD.2004.1382530	front matter
+2008	paper	Special Issues in Flash	Tei-Wei Kuo;Yuan-Hao Chang;Po-Chun Huang;Che-Wei Chang	821-826	10.1109/ICCAD.2008.4694174	missing in dblp (checked against Crossref 2026-12-07)

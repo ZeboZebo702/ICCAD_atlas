@@ -1,5 +1,5 @@
 # ICCAD 1991
-# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-07)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
 # GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.

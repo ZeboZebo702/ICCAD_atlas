@@ -1,8 +1,26 @@
 # ICCAD 2004
-# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-07)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
 # GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
+# added (not in dblp): Problems or opportunities? Beyond the 90nm frontier (front matter)
+# added (not in dblp): Tutorial 1: Best practices in low power design. 1. Power reduction techniques (front matter; Crossref prints "E. Mocii")
+# added (not in dblp): Tutorial 2: Physical design at 90nm and beyond (front matter)
+# added (not in dblp): Tutorial 3: Signal integrity and reliability of integrated circuits: practical considerations at 130nm and below (front matter; "cons erations" corrected)
+# added (not in dblp): Tutorial 4: Best practices in low-power design. 2. Industrial power reduction experiences (front matter)
+# added (not in dblp): Tutorial 5: Challenges and solutions in the design of high-frequency global clock distributions (front matter)
+# added (not in dblp): Tutorial 6: What's new in algorithms for CAD since you left school? (front matter)
+# added (not in dblp): IC design in 65 nm and beyond: evolution or revolution? (Sunday panel) (front matter)
+# added (not in dblp): Divine for dollars (Monday panel) (front matter)
+@keynote Problems or opportunities? Beyond the 90nm frontier | P. Rickert
+@panel Divine for dollars (Monday panel) | S. Kong; S.C. Goldstein {Seth Copen Goldstein Dblpgxscgoldstein}; M. McDermott; B. Nikolic {Borivoje Nikolic Dblpeaxgjji}; K. Pister; S. Teig
+@panel IC design in 65 nm and beyond: evolution or revolution? (Sunday panel) | J. Cohn {John M. Cohn Dblpdfxgdh}; U. Fassnacht; J. Kawa {Jamil Kawa Dblpiexcidh}; S.B. Nassif {Sani R. Nassif Dblpehxciej}; R. Otten {Ralph H. J. M. Otten Dblpabxbfej}; W. Wolf {Wayne H. Wolf Dblpdhgxgfgg}; Y. Zorian {Yervant Zorian Dblpaixdjhc}
+@talk Tutorial 1: Best practices in low power design. 1. Power reduction techniques | E. Macii {Enrico Macii Dblpjhxggei}; M. Pedram {Massoud Pedram Dblppxmassoudpedram}
+@talk Tutorial 2: Physical design at 90nm and beyond | A.B. Kahng {Andrew B. Kahng Dblpkxandrewbkahng}; P.J. Osler
+@talk Tutorial 3: Signal integrity and reliability of integrated circuits: practical considerations at 130nm and below | K. Tseng {Ken Tseng Dblpcdxbjjb}; S.M. Alam
+@talk Tutorial 4: Best practices in low-power design. 2. Industrial power reduction experiences | Vivek De {Vivek De Dblpjhxddde}; R. Zafalon
+@talk Tutorial 5: Challenges and solutions in the design of high-frequency global clock distributions | P. Restle {Phillip J. Restle Dblprxphilliprestle}; K. Shepard {Kenneth L. Shepard Dblpdhxjah}
+@talk Tutorial 6: What's new in algorithms for CAD since you left school? | S. Boyd {Stephen P. Boyd Dblpbxspboyd}; S. Sapatnekar {Sachin S. Sapatnekar Dblpsxsachinssapatnekar}
 Asymptotic probability extraction for non-normal distributions of circuit performance | Xin Li {Xin Li Dblpajxbdgfyb}; Jiayong Le {Jiayong Le Dblpdexdgbg}; Padmini Gopalakrishnan {Padmini Gopalakrishnan Dblphbxfjie}; Lawrence T. Pileggi {Lawrence T. Pileggi Dblppxlawrencetpileggi}
 Statistical design and optimization of SRAM cell for yield enhancement | Saibal Mukhopadhyay {Saibal Mukhopadhyay Dblpggxbcba}; Hamid Mahmoodi-Meimand {Hamid Mahmoodi Dblpmxhamidmahmoodi}; Kaushik Roy {Kaushik Roy Dblprxkaushikroy}
 Gate sizing for crosstalk reduction under timing constraints by Lagrangian relaxation | Debjit Sinha {Debjit Sinha Dblpchxbehc}; Hai Zhou {Hai Zhou Dblpzxhaizhou}
