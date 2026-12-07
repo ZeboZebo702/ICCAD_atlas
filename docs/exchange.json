@@ -21,41 +21,41 @@
   {
    "n": 2,
    "year": 1983,
-   "dates": "",
-   "place": "",
-   "web": "",
+   "dates": "September 12-15, 1983",
+   "place": "Santa Clara, CA, USA",
+   "web": "https://catalog.hathitrust.org/Record/010517577",
    "programme": false
   },
   {
    "n": 3,
    "year": 1984,
-   "dates": "",
-   "place": "",
-   "web": "",
+   "dates": "November 12-15, 1984",
+   "place": "Santa Clara, CA, USA",
+   "web": "https://catalog.hathitrust.org/Record/009672300",
    "programme": false
   },
   {
    "n": 4,
    "year": 1985,
    "dates": "",
-   "place": "",
-   "web": "",
+   "place": "Santa Clara, CA, USA",
+   "web": "https://catalog.hathitrust.org/Record/009672300",
    "programme": false
   },
   {
    "n": 5,
    "year": 1986,
    "dates": "",
-   "place": "",
-   "web": "",
+   "place": "Santa Clara, CA, USA",
+   "web": "https://catalog.hathitrust.org/Record/009672300",
    "programme": false
   },
   {
    "n": 6,
    "year": 1987,
-   "dates": "",
-   "place": "",
-   "web": "",
+   "dates": "November 9-12, 1987",
+   "place": "Santa Clara, CA, USA",
+   "web": "https://catalog.hathitrust.org/Record/009672689",
    "programme": false
   },
   {
@@ -463,7 +463,9 @@
   {
    "id": "name:andrew-b-kahng-dblpkxandrewbkahng",
    "name": "Andrew B. Kahng",
-   "aliases": [],
+   "aliases": [
+    "A.B. Kahng"
+   ],
    "dblp": [
     "k/AndrewBKahng"
    ],
@@ -475,7 +477,9 @@
   {
    "id": "name:sachin-s-sapatnekar-dblpsxsachinssapatnekar",
    "name": "Sachin S. Sapatnekar",
-   "aliases": [],
+   "aliases": [
+    "S. Sapatnekar"
+   ],
    "dblp": [
     "s/SachinSSapatnekar"
    ],
@@ -511,7 +515,9 @@
   {
    "id": "name:massoud-pedram-dblppxmassoudpedram",
    "name": "Massoud Pedram",
-   "aliases": [],
+   "aliases": [
+    "M. Pedram"
+   ],
    "dblp": [
     "p/MassoudPedram"
    ],
@@ -617,6 +623,23 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:lawrence-t-pileggi-dblppxlawrencetpileggi",
+   "name": "Lawrence T. Pileggi",
+   "aliases": [
+    "Lawrence T. Pillage",
+    "Larry T. Pileggi",
+    "L.T. Pillage",
+    "L. Pillage"
+   ],
+   "dblp": [
+    "p/LawrenceTPileggi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jiang-hu-dblpcaxfeffyb",
    "name": "Jiang Hu",
    "aliases": [],
@@ -641,14 +664,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:lawrence-t-pileggi-dblppxlawrencetpileggi",
-   "name": "Lawrence T. Pileggi",
-   "aliases": [
-    "Lawrence T. Pillage",
-    "Larry T. Pileggi"
-   ],
+   "id": "name:lei-he-dblphfxfghdyb",
+   "name": "Lei He",
+   "aliases": [],
    "dblp": [
-    "p/LawrenceTPileggi"
+    "75/5673-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -656,11 +676,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:lei-he-dblphfxfghdyb",
-   "name": "Lei He",
+   "id": "name:chung-kuan-cheng-dblpcxchungkuancheng",
+   "name": "Chung-Kuan Cheng",
    "aliases": [],
    "dblp": [
-    "75/5673-1"
+    "c/ChungKuanCheng"
    ],
    "orcid": "",
    "affiliations": [],
@@ -696,6 +716,20 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:kaushik-roy-dblprxkaushikroy",
+   "name": "Kaushik Roy",
+   "aliases": [
+    "K. Roy"
+   ],
+   "dblp": [
+    "r/KaushikRoy"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:yibo-lin-dblpjixiijc",
    "name": "Yibo Lin",
    "aliases": [],
@@ -708,35 +742,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:chung-kuan-cheng-dblpcxchungkuancheng",
-   "name": "Chung-Kuan Cheng",
-   "aliases": [],
-   "dblp": [
-    "c/ChungKuanCheng"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:farid-n-najm-dblpnxfaridnnajm",
    "name": "Farid N. Najm",
    "aliases": [],
    "dblp": [
     "n/FaridNNajm"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:kaushik-roy-dblprxkaushikroy",
-   "name": "Kaushik Roy",
-   "aliases": [],
-   "dblp": [
-    "r/KaushikRoy"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1209,7 +1219,9 @@
   {
    "id": "name:georges-g-e-gielen-dblphbxdbij",
    "name": "Georges G. E. Gielen",
-   "aliases": [],
+   "aliases": [
+    "G. Gielen"
+   ],
    "dblp": [
     "71/3189"
    ],
@@ -1473,11 +1485,37 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yuan-hao-chang-dblpejxcdjf",
+   "name": "Yuan-Hao Chang",
+   "aliases": [],
+   "dblp": [
+    "49/2395"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:zhuo-feng-dblpibxeeeb",
    "name": "Zhuo Feng",
    "aliases": [],
    "dblp": [
     "81/4441"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sani-r-nassif-dblpehxciej",
+   "name": "Sani R. Nassif",
+   "aliases": [
+    "S.B. Nassif"
+   ],
+   "dblp": [
+    "47/2849"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1533,18 +1571,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sani-r-nassif-dblpehxciej",
-   "name": "Sani R. Nassif",
-   "aliases": [],
-   "dblp": [
-    "47/2849"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:sung-mo-kang-dblpfhxcdib",
    "name": "Sung-Mo Kang",
    "aliases": [],
@@ -1593,11 +1619,14 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:yuan-hao-chang-dblpejxcdjf",
-   "name": "Yuan-Hao Chang",
-   "aliases": [],
+   "id": "name:carl-sechen-dblpghxbajh",
+   "name": "Carl Sechen",
+   "aliases": [
+    "Carl M. Sechen",
+    "C. Sechen"
+   ],
    "dblp": [
-    "49/2395"
+    "67/1097"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1804,20 +1833,6 @@
    "aliases": [],
    "dblp": [
     "13/2692-5"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:carl-sechen-dblpghxbajh",
-   "name": "Carl Sechen",
-   "aliases": [
-    "Carl M. Sechen"
-   ],
-   "dblp": [
-    "67/1097"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2041,6 +2056,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tei-wei-kuo-dblpahxdbib",
+   "name": "Tei-Wei Kuo",
+   "aliases": [],
+   "dblp": [
+    "07/3181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:a-richard-newton-dblpnxarichardnewton",
    "name": "A. Richard Newton",
    "aliases": [],
@@ -2163,18 +2190,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:tei-wei-kuo-dblpahxdbib",
-   "name": "Tei-Wei Kuo",
-   "aliases": [],
-   "dblp": [
-    "07/3181"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:ting-chi-wang-dblpfjxfch",
    "name": "Ting-Chi Wang",
    "aliases": [],
@@ -2273,10 +2288,26 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:daniel-gajski-dblpgxdanieldgajski",
+   "name": "Daniel Gajski",
+   "aliases": [
+    "Daniel D. Gajski",
+    "D.D. Gajski"
+   ],
+   "dblp": [
+    "g/DanielDGajski"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:wayne-h-wolf-dblpdhgxgfgg",
    "name": "Wayne H. Wolf",
    "aliases": [
-    "Marilyn Wolf"
+    "Marilyn Wolf",
+    "W. Wolf"
    ],
    "dblp": [
     "376/6566"
@@ -2304,20 +2335,6 @@
    "aliases": [],
    "dblp": [
     "51/3602"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:daniel-gajski-dblpgxdanieldgajski",
-   "name": "Daniel Gajski",
-   "aliases": [
-    "Daniel D. Gajski"
-   ],
-   "dblp": [
-    "g/DanielDGajski"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2961,6 +2978,20 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:janusz-rajski-dblpfdxgfff",
+   "name": "Janusz Rajski",
+   "aliases": [
+    "J. Rajski"
+   ],
+   "dblp": [
+    "53/6555"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jeyavijayan-rajendran-dblphjxjaag",
    "name": "Jeyavijayan Rajendran",
    "aliases": [
@@ -3233,9 +3264,25 @@
   {
    "id": "name:kenneth-l-shepard-dblpdhxjah",
    "name": "Kenneth L. Shepard",
-   "aliases": [],
+   "aliases": [
+    "K. Shepard"
+   ],
    "dblp": [
     "37/907"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-m-rabaey-dblprxjmrabaey",
+   "name": "Jan M. Rabaey",
+   "aliases": [
+    "J. Rabaey"
+   ],
+   "dblp": [
+    "r/JMRabaey"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3411,18 +3458,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:jan-m-rabaey-dblprxjmrabaey",
-   "name": "Jan M. Rabaey",
-   "aliases": [],
-   "dblp": [
-    "r/JMRabaey"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:janet-meiling-wang-dblpwxjanetmeilingwang",
    "name": "Janet Meiling Wang",
    "aliases": [
@@ -3430,18 +3465,6 @@
    ],
    "dblp": [
     "w/JanetMeilingWang"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:janusz-rajski-dblpfdxgfff",
-   "name": "Janusz Rajski",
-   "aliases": [],
-   "dblp": [
-    "53/6555"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3746,6 +3769,20 @@
    "aliases": [],
    "dblp": [
     "181/2621-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:reinaldo-a-bergamaschi-dblpedxfjae",
+   "name": "Reinaldo A. Bergamaschi",
+   "aliases": [
+    "R. Bergamaschi"
+   ],
+   "dblp": [
+    "43/5904"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4109,18 +4146,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:reinaldo-a-bergamaschi-dblpedxfjae",
-   "name": "Reinaldo A. Bergamaschi",
-   "aliases": [],
-   "dblp": [
-    "43/5904"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:rickard-ewetz-dblpbchxjaeb",
    "name": "Rickard Ewetz",
    "aliases": [],
@@ -4327,6 +4352,34 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:enrico-macii-dblpjhxggei",
+   "name": "Enrico Macii",
+   "aliases": [
+    "E. Macii"
+   ],
+   "dblp": [
+    "97/6648"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:willy-m-c-sansen-dblpiixbcaa",
+   "name": "Willy M. C. Sansen",
+   "aliases": [
+    "W. Sansen"
+   ],
+   "dblp": [
+    "88/1200"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:adnan-aziz-dblpfdxfdgi",
    "name": "Adnan Aziz",
    "aliases": [],
@@ -4444,18 +4497,6 @@
    "aliases": [],
    "dblp": [
     "27/1472"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:enrico-macii-dblpjhxggei",
-   "name": "Enrico Macii",
-   "aliases": [],
-   "dblp": [
-    "97/6648"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4952,18 +4993,6 @@
    "aliases": [],
    "dblp": [
     "80/773"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:willy-m-c-sansen-dblpiixbcaa",
-   "name": "Willy M. C. Sansen",
-   "aliases": [],
-   "dblp": [
-    "88/1200"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6234,6 +6263,18 @@
    "aliases": [],
    "dblp": [
     "89/4621"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vivek-de-dblpjhxddde",
+   "name": "Vivek De",
+   "aliases": [],
+   "dblp": [
+    "97/3334"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7703,18 +7744,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:vivek-de-dblpjhxddde",
-   "name": "Vivek De",
-   "aliases": [],
-   "dblp": [
-    "97/3334"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:vladimir-stojanovic-dblpbhxgjdh",
    "name": "Vladimir Stojanovic",
    "aliases": [],
@@ -7991,6 +8020,20 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:seth-copen-goldstein-dblpgxscgoldstein",
+   "name": "Seth Copen Goldstein",
+   "aliases": [
+    "S.C. Goldstein"
+   ],
+   "dblp": [
+    "g/SCGoldstein"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jonathan-allen-dblpedxdc",
    "name": "Jonathan Allen",
    "aliases": [],
@@ -8017,11 +8060,13 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:seth-copen-goldstein-dblpgxscgoldstein",
-   "name": "Seth Copen Goldstein",
-   "aliases": [],
+   "id": "name:yervant-zorian-dblpaixdjhc",
+   "name": "Yervant Zorian",
+   "aliases": [
+    "Y. Zorian"
+   ],
    "dblp": [
-    "g/SCGoldstein"
+    "08/3972"
    ],
    "orcid": "",
    "affiliations": [],
@@ -9919,6 +9964,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:nan-chi-chou-dblpdaxbhja",
+   "name": "Nan-Chi Chou",
+   "aliases": [],
+   "dblp": [
+    "30/1790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:nikhil-jayakumar-dblpjgxjeb",
    "name": "Nikhil Jayakumar",
    "aliases": [],
@@ -9960,6 +10017,20 @@
    "aliases": [],
    "dblp": [
     "180/5504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:noel-menezes-dblpfhxecg",
+   "name": "Noel Menezes",
+   "aliases": [
+    "N. Menezes"
+   ],
+   "dblp": [
+    "57/426"
    ],
    "orcid": "",
    "affiliations": [],
@@ -11077,18 +11148,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:yervant-zorian-dblpaixdjhc",
-   "name": "Yervant Zorian",
-   "aliases": [],
-   "dblp": [
-    "08/3972"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:yi-zhu-dblpghxejhcyc",
    "name": "Yi Zhu",
    "aliases": [],
@@ -11389,11 +11448,53 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:john-m-cohn-dblpdfxgdh",
+   "name": "John M. Cohn",
+   "aliases": [
+    "J. Cohn"
+   ],
+   "dblp": [
+    "35/637"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:olivier-coudert-dblpcgxgdgc",
    "name": "Olivier Coudert",
    "aliases": [],
    "dblp": [
     "26/6362"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ralph-h-j-m-otten-dblpabxbfej",
+   "name": "Ralph H. J. M. Otten",
+   "aliases": [
+    "R. Otten"
+   ],
+   "dblp": [
+    "01/1549"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-p-boyd-dblpbxspboyd",
+   "name": "Stephen P. Boyd",
+   "aliases": [
+    "S. Boyd"
+   ],
+   "dblp": [
+    "b/SPBoyd"
    ],
    "orcid": "",
    "affiliations": [],
@@ -12032,6 +12133,20 @@
    "aliases": [],
    "dblp": [
     "325/7738"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bozena-kaminska-dblpiixgfhi",
+   "name": "Bozena Kaminska",
+   "aliases": [
+    "B. Kaminska"
+   ],
+   "dblp": [
+    "88/6578"
    ],
    "orcid": "",
    "affiliations": [],
@@ -13961,18 +14076,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:john-m-cohn-dblpdfxgdh",
-   "name": "John M. Cohn",
-   "aliases": [],
-   "dblp": [
-    "35/637"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:john-sartori-dblpehxhdfi",
    "name": "John Sartori",
    "aliases": [],
@@ -15195,18 +15298,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:nan-chi-chou-dblpdaxbhja",
-   "name": "Nan-Chi Chou",
-   "aliases": [],
-   "dblp": [
-    "30/1790"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:nandhini-chandramoorthy-dblpcjxbbegj",
    "name": "Nandhini Chandramoorthy",
    "aliases": [],
@@ -15272,18 +15363,6 @@
    "aliases": [],
    "dblp": [
     "90/6854"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:noel-menezes-dblpfhxecg",
-   "name": "Noel Menezes",
-   "aliases": [],
-   "dblp": [
-    "57/426"
    ],
    "orcid": "",
    "affiliations": [],
@@ -15809,18 +15888,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:ralph-h-j-m-otten-dblpabxbfej",
-   "name": "Ralph H. J. M. Otten",
-   "aliases": [],
-   "dblp": [
-    "01/1549"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:ramachandra-achar-dblpedxbhae",
    "name": "Ramachandra Achar",
    "aliases": [],
@@ -16176,6 +16243,20 @@
    ],
    "dblp": [
     "s/SartajSahni"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:satyamurthy-pullela-dblpigxbhaj",
+   "name": "Satyamurthy Pullela",
+   "aliases": [
+    "S. Pullela"
+   ],
+   "dblp": [
+    "86/1709"
    ],
    "orcid": "",
    "affiliations": [],
@@ -16665,18 +16746,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:stephen-p-boyd-dblpbxspboyd",
-   "name": "Stephen P. Boyd",
-   "aliases": [],
-   "dblp": [
-    "b/SPBoyd"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:subarnarekha-sinha-dblpgfxfgig",
    "name": "Subarnarekha Sinha",
    "aliases": [],
@@ -16742,6 +16811,20 @@
    "aliases": [],
    "dblp": [
     "34/4525"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sybille-hellebrand-dblpjdxfhjj",
+   "name": "Sybille Hellebrand",
+   "aliases": [
+    "S. Hellebrand"
+   ],
+   "dblp": [
+    "93/5799"
    ],
    "orcid": "",
    "affiliations": [],
@@ -18347,11 +18430,53 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jamil-kawa-dblpiexcidh",
+   "name": "Jamil Kawa",
+   "aliases": [
+    "J. Kawa"
+   ],
+   "dblp": [
+    "84/2837"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:paul-d-franzon-dblpfxpauldfranzon",
    "name": "Paul D. Franzon",
    "aliases": [],
    "dblp": [
     "f/PaulDFranzon"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:phillip-j-restle-dblprxphilliprestle",
+   "name": "Phillip J. Restle",
+   "aliases": [
+    "P. Restle"
+   ],
+   "dblp": [
+    "r/PhillipRestle"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raul-camposano-dblpfbxbfab",
+   "name": "Raul Camposano",
+   "aliases": [
+    "R. Camposano"
+   ],
+   "dblp": [
+    "51/1501"
    ],
    "orcid": "",
    "affiliations": [],
@@ -19800,18 +19925,6 @@
    "aliases": [],
    "dblp": [
     "39/3790"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:bozena-kaminska-dblpiixgfhi",
-   "name": "Bozena Kaminska",
-   "aliases": [],
-   "dblp": [
-    "88/6578"
    ],
    "orcid": "",
    "affiliations": [],
@@ -23845,18 +23958,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:jamil-kawa-dblpiexcidh",
-   "name": "Jamil Kawa",
-   "aliases": [],
-   "dblp": [
-    "84/2837"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:jan-h-m-korst-dblpbhxggg",
    "name": "Jan H. M. Korst",
    "aliases": [],
@@ -26647,6 +26748,20 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:masato-edahiro-dblpbcxbdcb",
+   "name": "Masato Edahiro",
+   "aliases": [
+    "M. Edahiro"
+   ],
+   "dblp": [
+    "12/1321"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:masayuki-terai-dblpbexehac",
    "name": "Masayuki Terai",
    "aliases": [],
@@ -28403,18 +28518,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:phillip-j-restle-dblprxphilliprestle",
-   "name": "Phillip J. Restle",
-   "aliases": [],
-   "dblp": [
-    "r/PhillipRestle"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:phillip-stanley-marbell-dblphcxeigb",
    "name": "Phillip Stanley-Marbell",
    "aliases": [],
@@ -28960,18 +29063,6 @@
    "aliases": [],
    "dblp": [
     "59/2678"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:raul-camposano-dblpfbxbfab",
-   "name": "Raul Camposano",
-   "aliases": [],
-   "dblp": [
-    "51/1501"
    ],
    "orcid": "",
    "affiliations": [],
@@ -29644,18 +29735,6 @@
    "aliases": [],
    "dblp": [
     "301/8008"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:satyamurthy-pullela-dblpigxbhaj",
-   "name": "Satyamurthy Pullela",
-   "aliases": [],
-   "dblp": [
-    "86/1709"
    ],
    "orcid": "",
    "affiliations": [],
@@ -30599,6 +30678,20 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:srikanth-venkataraman-dblpedxbecb",
+   "name": "Srikanth Venkataraman",
+   "aliases": [
+    "S. Venkataraman"
+   ],
+   "dblp": [
+    "43/1421"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:srinivasan-murali-dblpedxgcij",
    "name": "Srinivasan Murali",
    "aliases": [],
@@ -30664,6 +30757,20 @@
    "aliases": [],
    "dblp": [
     "51/1003"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steffen-tarnick-dblpadxfaea",
+   "name": "Steffen Tarnick",
+   "aliases": [
+    "S. Tarnick"
+   ],
+   "dblp": [
+    "03/5040"
    ],
    "orcid": "",
    "affiliations": [],
@@ -31052,18 +31159,6 @@
    "aliases": [],
    "dblp": [
     "144/4482"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:sybille-hellebrand-dblpjdxfhjj",
-   "name": "Sybille Hellebrand",
-   "aliases": [],
-   "dblp": [
-    "93/5799"
    ],
    "orcid": "",
    "affiliations": [],
@@ -35212,6 +35307,34 @@
    "aliases": [],
    "dblp": [
     "42/3988"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:borivoje-nikolic-dblpeaxgjji",
+   "name": "Borivoje Nikolic",
+   "aliases": [
+    "B. Nikolic"
+   ],
+   "dblp": [
+    "40/6998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ken-tseng-dblpcdxbjjb",
+   "name": "Ken Tseng",
+   "aliases": [
+    "K. Tseng"
+   ],
+   "dblp": [
+    "23/1991"
    ],
    "orcid": "",
    "affiliations": [],
@@ -41831,18 +41954,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:borivoje-nikolic-dblpeaxgjji",
-   "name": "Borivoje Nikolic",
-   "aliases": [],
-   "dblp": [
-    "40/6998"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:bosheng-liu-dblpbcexeadd",
    "name": "Bosheng Liu",
    "aliases": [],
@@ -43649,6 +43760,16 @@
    "dblp": [
     "64/1249"
    ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:che-wei-chang",
+   "name": "Che-Wei Chang",
+   "aliases": [],
+   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -53519,6 +53640,16 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:g-kemnitz",
+   "name": "G. Kemnitz",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:g-louis-dblpdixfci",
    "name": "G. Louis",
    "aliases": [],
@@ -60983,6 +61114,16 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:j-hartmann",
+   "name": "J. Hartmann",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:j-janak-dblpajxcj",
    "name": "J. Janak",
    "aliases": [],
@@ -61037,6 +61178,16 @@
    "dblp": [
     "162/0757"
    ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-omar",
+   "name": "J. Omar",
+   "aliases": [],
+   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -69539,18 +69690,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:ken-tseng-dblpcdxbjjb",
-   "name": "Ken Tseng",
-   "aliases": [],
-   "dblp": [
-    "23/1991"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:ken-ichi-okada-dblpefxcbccyb",
    "name": "Ken-ichi Okada",
    "aliases": [],
@@ -75436,18 +75575,6 @@
    "aliases": [],
    "dblp": [
     "130/9918"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:masato-edahiro-dblpbcxbdcb",
-   "name": "Masato Edahiro",
-   "aliases": [],
-   "dblp": [
-    "12/1321"
    ],
    "orcid": "",
    "affiliations": [],
@@ -83819,6 +83946,16 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:po-chun-huang",
+   "name": "Po-Chun Huang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:po-chun-huang-dblpedxbeig",
    "name": "Po-Chun Huang",
    "aliases": [],
@@ -88289,6 +88426,16 @@
    "dblp": [
     "78/2305"
    ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-boubezari",
+   "name": "S. Boubezari",
+   "aliases": [],
+   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -93935,18 +94082,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:srikanth-venkataraman-dblpedxbecb",
-   "name": "Srikanth Venkataraman",
-   "aliases": [],
-   "dblp": [
-    "43/1421"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:srilalith-nampally-dblpdhhxighf",
    "name": "Srilalith Nampally",
    "aliases": [],
@@ -94168,18 +94303,6 @@
    "aliases": [],
    "dblp": [
     "30/3527"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:steffen-tarnick-dblpadxfaea",
-   "name": "Steffen Tarnick",
-   "aliases": [],
-   "dblp": [
-    "03/5040"
    ],
    "orcid": "",
    "affiliations": [],
@@ -113207,6 +113330,16 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:i-young",
+   "name": "I. Young",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:j-duley-dblpggxeahe",
    "name": "J. Duley",
    "aliases": [],
@@ -113231,6 +113364,16 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:k-pister",
+   "name": "K. Pister",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:krysta-m-svore-dblpsxkmsvore",
    "name": "Krysta M. Svore",
    "aliases": [],
@@ -113243,12 +113386,52 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:m-mcdermott",
+   "name": "M. McDermott",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:naresh-soni-dblpfjxcjhc",
    "name": "Naresh Soni",
    "aliases": [],
    "dblp": [
     "59/2972"
    ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:p-reynaert",
+   "name": "P. Reynaert",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:p-rickert",
+   "name": "P. Rickert",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:p-j-osler",
+   "name": "P.J. Osler",
+   "aliases": [],
+   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -113279,12 +113462,52 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:r-zafalon",
+   "name": "R. Zafalon",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:randy-harr-dblphbxggde",
    "name": "Randy Harr",
    "aliases": [],
    "dblp": [
     "71/6634"
    ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:s-kong",
+   "name": "S. Kong",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:s-teig",
+   "name": "S. Teig",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:s-m-alam",
+   "name": "S.M. Alam",
+   "aliases": [],
+   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -113309,6 +113532,16 @@
    "dblp": [
     "20/2976"
    ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:u-fassnacht",
+   "name": "U. Fassnacht",
+   "aliases": [],
+   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -126719,6 +126952,24 @@
    "edition": 12,
    "year": 1993,
    "kind": "paper",
+   "title": "A timing driven N-way chip and multi-chip partitioner",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kaushik-roy-dblprxkaushikroy",
+     "as_printed": "K. Roy"
+    },
+    {
+     "id": "name:carl-sechen-dblpghxbajh",
+     "as_printed": "C. Sechen"
+    }
+   ]
+  },
+  {
+   "id": "iccad1993:042",
+   "edition": 12,
+   "year": 1993,
+   "kind": "paper",
    "title": "Polynomial algorithms for the synthesis for hazard-free circuits from signal transition graphs",
    "session": "",
    "people": [
@@ -126733,7 +126984,7 @@
    ]
   },
   {
-   "id": "iccad1993:042",
+   "id": "iccad1993:043",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -126751,7 +127002,7 @@
    ]
   },
   {
-   "id": "iccad1993:043",
+   "id": "iccad1993:044",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -126773,7 +127024,7 @@
    ]
   },
   {
-   "id": "iccad1993:044",
+   "id": "iccad1993:045",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -126795,7 +127046,7 @@
    ]
   },
   {
-   "id": "iccad1993:045",
+   "id": "iccad1993:046",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -126817,7 +127068,7 @@
    ]
   },
   {
-   "id": "iccad1993:046",
+   "id": "iccad1993:047",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -126851,7 +127102,7 @@
    ]
   },
   {
-   "id": "iccad1993:047",
+   "id": "iccad1993:048",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -126869,7 +127120,7 @@
    ]
   },
   {
-   "id": "iccad1993:048",
+   "id": "iccad1993:049",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -126899,7 +127150,7 @@
    ]
   },
   {
-   "id": "iccad1993:049",
+   "id": "iccad1993:050",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -126913,7 +127164,7 @@
    ]
   },
   {
-   "id": "iccad1993:050",
+   "id": "iccad1993:051",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -126931,7 +127182,7 @@
    ]
   },
   {
-   "id": "iccad1993:051",
+   "id": "iccad1993:052",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -126949,7 +127200,7 @@
    ]
   },
   {
-   "id": "iccad1993:052",
+   "id": "iccad1993:053",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -126967,7 +127218,7 @@
    ]
   },
   {
-   "id": "iccad1993:053",
+   "id": "iccad1993:054",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -126989,7 +127240,7 @@
    ]
   },
   {
-   "id": "iccad1993:054",
+   "id": "iccad1993:055",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127007,7 +127258,7 @@
    ]
   },
   {
-   "id": "iccad1993:055",
+   "id": "iccad1993:056",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127025,7 +127276,7 @@
    ]
   },
   {
-   "id": "iccad1993:056",
+   "id": "iccad1993:057",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127039,7 +127290,7 @@
    ]
   },
   {
-   "id": "iccad1993:057",
+   "id": "iccad1993:058",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127061,7 +127312,7 @@
    ]
   },
   {
-   "id": "iccad1993:058",
+   "id": "iccad1993:059",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127087,7 +127338,7 @@
    ]
   },
   {
-   "id": "iccad1993:059",
+   "id": "iccad1993:060",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127101,7 +127352,7 @@
    ]
   },
   {
-   "id": "iccad1993:060",
+   "id": "iccad1993:061",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127119,7 +127370,7 @@
    ]
   },
   {
-   "id": "iccad1993:061",
+   "id": "iccad1993:062",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127133,7 +127384,7 @@
    ]
   },
   {
-   "id": "iccad1993:062",
+   "id": "iccad1993:063",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127151,7 +127402,7 @@
    ]
   },
   {
-   "id": "iccad1993:063",
+   "id": "iccad1993:064",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127173,7 +127424,7 @@
    ]
   },
   {
-   "id": "iccad1993:064",
+   "id": "iccad1993:065",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127191,7 +127442,7 @@
    ]
   },
   {
-   "id": "iccad1993:065",
+   "id": "iccad1993:066",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127213,7 +127464,7 @@
    ]
   },
   {
-   "id": "iccad1993:066",
+   "id": "iccad1993:067",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127235,7 +127486,7 @@
    ]
   },
   {
-   "id": "iccad1993:067",
+   "id": "iccad1993:068",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127257,7 +127508,7 @@
    ]
   },
   {
-   "id": "iccad1993:068",
+   "id": "iccad1993:069",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127275,7 +127526,7 @@
    ]
   },
   {
-   "id": "iccad1993:069",
+   "id": "iccad1993:070",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127297,7 +127548,7 @@
    ]
   },
   {
-   "id": "iccad1993:070",
+   "id": "iccad1993:071",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127315,7 +127566,7 @@
    ]
   },
   {
-   "id": "iccad1993:071",
+   "id": "iccad1993:072",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127333,7 +127584,7 @@
    ]
   },
   {
-   "id": "iccad1993:072",
+   "id": "iccad1993:073",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127359,7 +127610,7 @@
    ]
   },
   {
-   "id": "iccad1993:073",
+   "id": "iccad1993:074",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127377,7 +127628,7 @@
    ]
   },
   {
-   "id": "iccad1993:074",
+   "id": "iccad1993:075",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127395,7 +127646,7 @@
    ]
   },
   {
-   "id": "iccad1993:075",
+   "id": "iccad1993:076",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127421,7 +127672,7 @@
    ]
   },
   {
-   "id": "iccad1993:076",
+   "id": "iccad1993:077",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127439,7 +127690,7 @@
    ]
   },
   {
-   "id": "iccad1993:077",
+   "id": "iccad1993:078",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127461,7 +127712,7 @@
    ]
   },
   {
-   "id": "iccad1993:078",
+   "id": "iccad1993:079",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127487,7 +127738,7 @@
    ]
   },
   {
-   "id": "iccad1993:079",
+   "id": "iccad1993:080",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127505,7 +127756,7 @@
    ]
   },
   {
-   "id": "iccad1993:080",
+   "id": "iccad1993:081",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127523,7 +127774,7 @@
    ]
   },
   {
-   "id": "iccad1993:081",
+   "id": "iccad1993:082",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127545,7 +127796,7 @@
    ]
   },
   {
-   "id": "iccad1993:082",
+   "id": "iccad1993:083",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127567,7 +127818,7 @@
    ]
   },
   {
-   "id": "iccad1993:083",
+   "id": "iccad1993:084",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127597,7 +127848,7 @@
    ]
   },
   {
-   "id": "iccad1993:084",
+   "id": "iccad1993:085",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127619,7 +127870,7 @@
    ]
   },
   {
-   "id": "iccad1993:085",
+   "id": "iccad1993:086",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127649,7 +127900,7 @@
    ]
   },
   {
-   "id": "iccad1993:086",
+   "id": "iccad1993:087",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127663,7 +127914,7 @@
    ]
   },
   {
-   "id": "iccad1993:087",
+   "id": "iccad1993:088",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127677,7 +127928,7 @@
    ]
   },
   {
-   "id": "iccad1993:088",
+   "id": "iccad1993:089",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127699,7 +127950,127 @@
    ]
   },
   {
-   "id": "iccad1993:089",
+   "id": "iccad1993:090",
+   "edition": 12,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Wire Length And Delay Minimization In General Clock Net Routing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nan-chi-chou-dblpdaxbhja",
+     "as_printed": "Nan-Chi Chou"
+    },
+    {
+     "id": "name:chung-kuan-cheng-dblpcxchungkuancheng",
+     "as_printed": "Chung-Kuan Cheng"
+    }
+   ]
+  },
+  {
+   "id": "iccad1993:091",
+   "edition": 12,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Skew And Delay Optimization For Reliable Buffered Clock Trees",
+   "session": "",
+   "people": [
+    {
+     "id": "name:satyamurthy-pullela-dblpigxbhaj",
+     "as_printed": "S. Pullela"
+    },
+    {
+     "id": "name:noel-menezes-dblpfhxecg",
+     "as_printed": "N. Menezes"
+    },
+    {
+     "id": "name:j-omar",
+     "as_printed": "J. Omar"
+    },
+    {
+     "id": "name:lawrence-t-pileggi-dblppxlawrencetpileggi",
+     "as_printed": "L.T. Pillage"
+    }
+   ]
+  },
+  {
+   "id": "iccad1993:092",
+   "edition": 12,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Delay Minimization For Zero-skew Routing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masato-edahiro-dblpbcxbdcb",
+     "as_printed": "M. Edahiro"
+    }
+   ]
+  },
+  {
+   "id": "iccad1993:093",
+   "edition": 12,
+   "year": 1993,
+   "kind": "paper",
+   "title": "How To Do Weighted Random Testing For Bist?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:j-hartmann",
+     "as_printed": "J. Hartmann"
+    },
+    {
+     "id": "name:g-kemnitz",
+     "as_printed": "G. Kemnitz"
+    }
+   ]
+  },
+  {
+   "id": "iccad1993:094",
+   "edition": 12,
+   "year": 1993,
+   "kind": "paper",
+   "title": "An Efficient Bist Scheme Based On Reseeding Of Multiple Polynomial Linear Feedback Shift Registers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:srikanth-venkataraman-dblpedxbecb",
+     "as_printed": "S. Venkataraman"
+    },
+    {
+     "id": "name:janusz-rajski-dblpfdxgfff",
+     "as_printed": "J. Rajski"
+    },
+    {
+     "id": "name:sybille-hellebrand-dblpjdxfhjj",
+     "as_printed": "S. Hellebrand"
+    },
+    {
+     "id": "name:steffen-tarnick-dblpadxfaea",
+     "as_printed": "S. Tarnick"
+    }
+   ]
+  },
+  {
+   "id": "iccad1993:095",
+   "edition": 12,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Cellular Automata Synthesis Based On Precomputed Test Vectors For Built-in Self-test",
+   "session": "",
+   "people": [
+    {
+     "id": "name:s-boubezari",
+     "as_printed": "S. Boubezari"
+    },
+    {
+     "id": "name:bozena-kaminska-dblpiixgfhi",
+     "as_printed": "B. Kaminska"
+    }
+   ]
+  },
+  {
+   "id": "iccad1993:096",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127713,7 +128084,7 @@
    ]
   },
   {
-   "id": "iccad1993:090",
+   "id": "iccad1993:097",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127731,7 +128102,7 @@
    ]
   },
   {
-   "id": "iccad1993:091",
+   "id": "iccad1993:098",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127753,7 +128124,7 @@
    ]
   },
   {
-   "id": "iccad1993:092",
+   "id": "iccad1993:099",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127775,7 +128146,7 @@
    ]
   },
   {
-   "id": "iccad1993:093",
+   "id": "iccad1993:100",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127801,7 +128172,7 @@
    ]
   },
   {
-   "id": "iccad1993:094",
+   "id": "iccad1993:101",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127815,7 +128186,7 @@
    ]
   },
   {
-   "id": "iccad1993:095",
+   "id": "iccad1993:102",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127837,7 +128208,7 @@
    ]
   },
   {
-   "id": "iccad1993:096",
+   "id": "iccad1993:103",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127855,7 +128226,7 @@
    ]
   },
   {
-   "id": "iccad1993:097",
+   "id": "iccad1993:104",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127877,7 +128248,7 @@
    ]
   },
   {
-   "id": "iccad1993:098",
+   "id": "iccad1993:105",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127895,7 +128266,7 @@
    ]
   },
   {
-   "id": "iccad1993:099",
+   "id": "iccad1993:106",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127921,7 +128292,7 @@
    ]
   },
   {
-   "id": "iccad1993:100",
+   "id": "iccad1993:107",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127943,7 +128314,7 @@
    ]
   },
   {
-   "id": "iccad1993:101",
+   "id": "iccad1993:108",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127965,7 +128336,7 @@
    ]
   },
   {
-   "id": "iccad1993:102",
+   "id": "iccad1993:109",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -127987,7 +128358,7 @@
    ]
   },
   {
-   "id": "iccad1993:103",
+   "id": "iccad1993:110",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128009,7 +128380,7 @@
    ]
   },
   {
-   "id": "iccad1993:104",
+   "id": "iccad1993:111",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128027,7 +128398,7 @@
    ]
   },
   {
-   "id": "iccad1993:105",
+   "id": "iccad1993:112",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128049,7 +128420,7 @@
    ]
   },
   {
-   "id": "iccad1993:106",
+   "id": "iccad1993:113",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128071,7 +128442,7 @@
    ]
   },
   {
-   "id": "iccad1993:107",
+   "id": "iccad1993:114",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128089,7 +128460,7 @@
    ]
   },
   {
-   "id": "iccad1993:108",
+   "id": "iccad1993:115",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128111,7 +128482,7 @@
    ]
   },
   {
-   "id": "iccad1993:109",
+   "id": "iccad1993:116",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128137,7 +128508,7 @@
    ]
   },
   {
-   "id": "iccad1993:110",
+   "id": "iccad1993:117",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128155,7 +128526,7 @@
    ]
   },
   {
-   "id": "iccad1993:111",
+   "id": "iccad1993:118",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128173,7 +128544,7 @@
    ]
   },
   {
-   "id": "iccad1993:112",
+   "id": "iccad1993:119",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128195,7 +128566,7 @@
    ]
   },
   {
-   "id": "iccad1993:113",
+   "id": "iccad1993:120",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128221,7 +128592,7 @@
    ]
   },
   {
-   "id": "iccad1993:114",
+   "id": "iccad1993:121",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128243,7 +128614,7 @@
    ]
   },
   {
-   "id": "iccad1993:115",
+   "id": "iccad1993:122",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128261,7 +128632,7 @@
    ]
   },
   {
-   "id": "iccad1993:116",
+   "id": "iccad1993:123",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128279,7 +128650,7 @@
    ]
   },
   {
-   "id": "iccad1993:117",
+   "id": "iccad1993:124",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128297,7 +128668,7 @@
    ]
   },
   {
-   "id": "iccad1993:118",
+   "id": "iccad1993:125",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128315,7 +128686,7 @@
    ]
   },
   {
-   "id": "iccad1993:119",
+   "id": "iccad1993:126",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128333,7 +128704,7 @@
    ]
   },
   {
-   "id": "iccad1993:120",
+   "id": "iccad1993:127",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128355,7 +128726,7 @@
    ]
   },
   {
-   "id": "iccad1993:121",
+   "id": "iccad1993:128",
    "edition": 12,
    "year": 1993,
    "kind": "paper",
@@ -128380,6 +128751,114 @@
    "id": "iccad1994:000",
    "edition": 13,
    "year": 1994,
+   "kind": "talk",
+   "title": "CAD Profession: Facts, Trends And Illusions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-gajski-dblpgxdanieldgajski",
+     "as_printed": "D.D. Gajski"
+    }
+   ]
+  },
+  {
+   "id": "iccad1994:001",
+   "edition": 13,
+   "year": 1994,
+   "kind": "talk",
+   "title": "Future Of ICCAD: Teenage Years",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-gajski-dblpgxdanieldgajski",
+     "as_printed": "D.D. Gajski"
+    }
+   ]
+  },
+  {
+   "id": "iccad1994:002",
+   "edition": 13,
+   "year": 1994,
+   "kind": "talk",
+   "title": "Tutorial: Behavioral Synthesis From Research To Production Use",
+   "session": "",
+   "people": [
+    {
+     "id": "name:reinaldo-a-bergamaschi-dblpedxfjae",
+     "as_printed": "R. Bergamaschi"
+    },
+    {
+     "id": "name:raul-camposano-dblpfbxbfab",
+     "as_printed": "R. Camposano"
+    }
+   ]
+  },
+  {
+   "id": "iccad1994:003",
+   "edition": 13,
+   "year": 1994,
+   "kind": "talk",
+   "title": "Tutorial: CAD Tools For Mixed-signal Simulation, Synthesis And Layout",
+   "session": "",
+   "people": [
+    {
+     "id": "name:georges-g-e-gielen-dblphbxdbij",
+     "as_printed": "G. Gielen"
+    },
+    {
+     "id": "name:willy-m-c-sansen-dblpiixbcaa",
+     "as_printed": "W. Sansen"
+    },
+    {
+     "id": "name:p-reynaert",
+     "as_printed": "P. Reynaert"
+    }
+   ]
+  },
+  {
+   "id": "iccad1994:004",
+   "edition": 13,
+   "year": 1994,
+   "kind": "talk",
+   "title": "Tutorial: Design Solutions And Challenges For Low Power Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:massoud-pedram-dblppxmassoudpedram",
+     "as_printed": "M. Pedram"
+    },
+    {
+     "id": "name:jan-m-rabaey-dblprxjmrabaey",
+     "as_printed": "J. Rabaey"
+    }
+   ]
+  },
+  {
+   "id": "iccad1994:005",
+   "edition": 13,
+   "year": 1994,
+   "kind": "talk",
+   "title": "Tutorial: Digital Circuit Interconnect: Issues, Models, Analysis And Design",
+   "session": "",
+   "people": [
+    {
+     "id": "name:i-young",
+     "as_printed": "I. Young"
+    },
+    {
+     "id": "name:lawrence-t-pileggi-dblppxlawrencetpileggi",
+     "as_printed": "L. Pillage"
+    },
+    {
+     "id": "name:john-m-cohn-dblpdfxgdh",
+     "as_printed": "J. Cohn"
+    }
+   ]
+  },
+  {
+   "id": "iccad1994:006",
+   "edition": 13,
+   "year": 1994,
    "kind": "paper",
    "title": "Perturb and simplify: multi-level boolean network optimizer",
    "session": "",
@@ -128395,7 +128874,7 @@
    ]
   },
   {
-   "id": "iccad1994:001",
+   "id": "iccad1994:007",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128413,7 +128892,7 @@
    ]
   },
   {
-   "id": "iccad1994:002",
+   "id": "iccad1994:008",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128439,7 +128918,7 @@
    ]
   },
   {
-   "id": "iccad1994:003",
+   "id": "iccad1994:009",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128457,7 +128936,7 @@
    ]
   },
   {
-   "id": "iccad1994:004",
+   "id": "iccad1994:010",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128479,7 +128958,7 @@
    ]
   },
   {
-   "id": "iccad1994:005",
+   "id": "iccad1994:011",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128501,7 +128980,7 @@
    ]
   },
   {
-   "id": "iccad1994:006",
+   "id": "iccad1994:012",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128527,7 +129006,7 @@
    ]
   },
   {
-   "id": "iccad1994:007",
+   "id": "iccad1994:013",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128549,7 +129028,7 @@
    ]
   },
   {
-   "id": "iccad1994:008",
+   "id": "iccad1994:014",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128567,7 +129046,7 @@
    ]
   },
   {
-   "id": "iccad1994:009",
+   "id": "iccad1994:015",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128585,7 +129064,7 @@
    ]
   },
   {
-   "id": "iccad1994:010",
+   "id": "iccad1994:016",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128607,7 +129086,7 @@
    ]
   },
   {
-   "id": "iccad1994:011",
+   "id": "iccad1994:017",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128625,7 +129104,7 @@
    ]
   },
   {
-   "id": "iccad1994:012",
+   "id": "iccad1994:018",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128655,7 +129134,7 @@
    ]
   },
   {
-   "id": "iccad1994:013",
+   "id": "iccad1994:019",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128685,7 +129164,7 @@
    ]
   },
   {
-   "id": "iccad1994:014",
+   "id": "iccad1994:020",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128711,7 +129190,7 @@
    ]
   },
   {
-   "id": "iccad1994:015",
+   "id": "iccad1994:021",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128729,7 +129208,7 @@
    ]
   },
   {
-   "id": "iccad1994:016",
+   "id": "iccad1994:022",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128755,7 +129234,7 @@
    ]
   },
   {
-   "id": "iccad1994:017",
+   "id": "iccad1994:023",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128773,7 +129252,7 @@
    ]
   },
   {
-   "id": "iccad1994:018",
+   "id": "iccad1994:024",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128791,7 +129270,7 @@
    ]
   },
   {
-   "id": "iccad1994:019",
+   "id": "iccad1994:025",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128813,7 +129292,7 @@
    ]
   },
   {
-   "id": "iccad1994:020",
+   "id": "iccad1994:026",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128831,7 +129310,7 @@
    ]
   },
   {
-   "id": "iccad1994:021",
+   "id": "iccad1994:027",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128849,7 +129328,7 @@
    ]
   },
   {
-   "id": "iccad1994:022",
+   "id": "iccad1994:028",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128867,7 +129346,7 @@
    ]
   },
   {
-   "id": "iccad1994:023",
+   "id": "iccad1994:029",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128885,7 +129364,7 @@
    ]
   },
   {
-   "id": "iccad1994:024",
+   "id": "iccad1994:030",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128903,7 +129382,7 @@
    ]
   },
   {
-   "id": "iccad1994:025",
+   "id": "iccad1994:031",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128925,7 +129404,7 @@
    ]
   },
   {
-   "id": "iccad1994:026",
+   "id": "iccad1994:032",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128947,7 +129426,7 @@
    ]
   },
   {
-   "id": "iccad1994:027",
+   "id": "iccad1994:033",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128969,7 +129448,7 @@
    ]
   },
   {
-   "id": "iccad1994:028",
+   "id": "iccad1994:034",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -128987,7 +129466,7 @@
    ]
   },
   {
-   "id": "iccad1994:029",
+   "id": "iccad1994:035",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129009,7 +129488,7 @@
    ]
   },
   {
-   "id": "iccad1994:030",
+   "id": "iccad1994:036",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129035,7 +129514,7 @@
    ]
   },
   {
-   "id": "iccad1994:031",
+   "id": "iccad1994:037",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129053,7 +129532,7 @@
    ]
   },
   {
-   "id": "iccad1994:032",
+   "id": "iccad1994:038",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129071,7 +129550,7 @@
    ]
   },
   {
-   "id": "iccad1994:033",
+   "id": "iccad1994:039",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129089,7 +129568,7 @@
    ]
   },
   {
-   "id": "iccad1994:034",
+   "id": "iccad1994:040",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129107,7 +129586,7 @@
    ]
   },
   {
-   "id": "iccad1994:035",
+   "id": "iccad1994:041",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129125,7 +129604,7 @@
    ]
   },
   {
-   "id": "iccad1994:036",
+   "id": "iccad1994:042",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129143,7 +129622,7 @@
    ]
   },
   {
-   "id": "iccad1994:037",
+   "id": "iccad1994:043",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129161,7 +129640,7 @@
    ]
   },
   {
-   "id": "iccad1994:038",
+   "id": "iccad1994:044",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129191,7 +129670,7 @@
    ]
   },
   {
-   "id": "iccad1994:039",
+   "id": "iccad1994:045",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129209,7 +129688,7 @@
    ]
   },
   {
-   "id": "iccad1994:040",
+   "id": "iccad1994:046",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129227,7 +129706,7 @@
    ]
   },
   {
-   "id": "iccad1994:041",
+   "id": "iccad1994:047",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129241,7 +129720,7 @@
    ]
   },
   {
-   "id": "iccad1994:042",
+   "id": "iccad1994:048",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129271,7 +129750,7 @@
    ]
   },
   {
-   "id": "iccad1994:043",
+   "id": "iccad1994:049",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129289,7 +129768,7 @@
    ]
   },
   {
-   "id": "iccad1994:044",
+   "id": "iccad1994:050",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129311,7 +129790,7 @@
    ]
   },
   {
-   "id": "iccad1994:045",
+   "id": "iccad1994:051",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129329,7 +129808,7 @@
    ]
   },
   {
-   "id": "iccad1994:046",
+   "id": "iccad1994:052",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129347,7 +129826,7 @@
    ]
   },
   {
-   "id": "iccad1994:047",
+   "id": "iccad1994:053",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129385,7 +129864,7 @@
    ]
   },
   {
-   "id": "iccad1994:048",
+   "id": "iccad1994:054",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129407,7 +129886,7 @@
    ]
   },
   {
-   "id": "iccad1994:049",
+   "id": "iccad1994:055",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129429,7 +129908,7 @@
    ]
   },
   {
-   "id": "iccad1994:050",
+   "id": "iccad1994:056",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129451,7 +129930,7 @@
    ]
   },
   {
-   "id": "iccad1994:051",
+   "id": "iccad1994:057",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129469,7 +129948,7 @@
    ]
   },
   {
-   "id": "iccad1994:052",
+   "id": "iccad1994:058",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129487,7 +129966,7 @@
    ]
   },
   {
-   "id": "iccad1994:053",
+   "id": "iccad1994:059",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129509,7 +129988,7 @@
    ]
   },
   {
-   "id": "iccad1994:054",
+   "id": "iccad1994:060",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129527,7 +130006,7 @@
    ]
   },
   {
-   "id": "iccad1994:055",
+   "id": "iccad1994:061",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129545,7 +130024,7 @@
    ]
   },
   {
-   "id": "iccad1994:056",
+   "id": "iccad1994:062",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129567,7 +130046,7 @@
    ]
   },
   {
-   "id": "iccad1994:057",
+   "id": "iccad1994:063",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129585,7 +130064,7 @@
    ]
   },
   {
-   "id": "iccad1994:058",
+   "id": "iccad1994:064",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129611,7 +130090,7 @@
    ]
   },
   {
-   "id": "iccad1994:059",
+   "id": "iccad1994:065",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129629,7 +130108,7 @@
    ]
   },
   {
-   "id": "iccad1994:060",
+   "id": "iccad1994:066",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129655,7 +130134,7 @@
    ]
   },
   {
-   "id": "iccad1994:061",
+   "id": "iccad1994:067",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129673,7 +130152,7 @@
    ]
   },
   {
-   "id": "iccad1994:062",
+   "id": "iccad1994:068",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129695,7 +130174,7 @@
    ]
   },
   {
-   "id": "iccad1994:063",
+   "id": "iccad1994:069",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129717,7 +130196,7 @@
    ]
   },
   {
-   "id": "iccad1994:064",
+   "id": "iccad1994:070",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129735,7 +130214,7 @@
    ]
   },
   {
-   "id": "iccad1994:065",
+   "id": "iccad1994:071",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129757,7 +130236,7 @@
    ]
   },
   {
-   "id": "iccad1994:066",
+   "id": "iccad1994:072",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129775,7 +130254,7 @@
    ]
   },
   {
-   "id": "iccad1994:067",
+   "id": "iccad1994:073",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129793,7 +130272,7 @@
    ]
   },
   {
-   "id": "iccad1994:068",
+   "id": "iccad1994:074",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129819,7 +130298,7 @@
    ]
   },
   {
-   "id": "iccad1994:069",
+   "id": "iccad1994:075",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129845,7 +130324,7 @@
    ]
   },
   {
-   "id": "iccad1994:070",
+   "id": "iccad1994:076",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129863,7 +130342,7 @@
    ]
   },
   {
-   "id": "iccad1994:071",
+   "id": "iccad1994:077",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129885,7 +130364,7 @@
    ]
   },
   {
-   "id": "iccad1994:072",
+   "id": "iccad1994:078",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129911,7 +130390,7 @@
    ]
   },
   {
-   "id": "iccad1994:073",
+   "id": "iccad1994:079",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129929,7 +130408,7 @@
    ]
   },
   {
-   "id": "iccad1994:074",
+   "id": "iccad1994:080",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129947,7 +130426,7 @@
    ]
   },
   {
-   "id": "iccad1994:075",
+   "id": "iccad1994:081",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129965,7 +130444,7 @@
    ]
   },
   {
-   "id": "iccad1994:076",
+   "id": "iccad1994:082",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -129987,7 +130466,7 @@
    ]
   },
   {
-   "id": "iccad1994:077",
+   "id": "iccad1994:083",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130005,7 +130484,7 @@
    ]
   },
   {
-   "id": "iccad1994:078",
+   "id": "iccad1994:084",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130035,7 +130514,7 @@
    ]
   },
   {
-   "id": "iccad1994:079",
+   "id": "iccad1994:085",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130057,7 +130536,7 @@
    ]
   },
   {
-   "id": "iccad1994:080",
+   "id": "iccad1994:086",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130079,7 +130558,7 @@
    ]
   },
   {
-   "id": "iccad1994:081",
+   "id": "iccad1994:087",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130101,7 +130580,7 @@
    ]
   },
   {
-   "id": "iccad1994:082",
+   "id": "iccad1994:088",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130123,7 +130602,7 @@
    ]
   },
   {
-   "id": "iccad1994:083",
+   "id": "iccad1994:089",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130141,7 +130620,7 @@
    ]
   },
   {
-   "id": "iccad1994:084",
+   "id": "iccad1994:090",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130167,7 +130646,7 @@
    ]
   },
   {
-   "id": "iccad1994:085",
+   "id": "iccad1994:091",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130185,7 +130664,7 @@
    ]
   },
   {
-   "id": "iccad1994:086",
+   "id": "iccad1994:092",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130203,7 +130682,7 @@
    ]
   },
   {
-   "id": "iccad1994:087",
+   "id": "iccad1994:093",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130229,7 +130708,7 @@
    ]
   },
   {
-   "id": "iccad1994:088",
+   "id": "iccad1994:094",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130247,7 +130726,7 @@
    ]
   },
   {
-   "id": "iccad1994:089",
+   "id": "iccad1994:095",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130265,7 +130744,7 @@
    ]
   },
   {
-   "id": "iccad1994:090",
+   "id": "iccad1994:096",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130283,7 +130762,7 @@
    ]
   },
   {
-   "id": "iccad1994:091",
+   "id": "iccad1994:097",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130309,7 +130788,7 @@
    ]
   },
   {
-   "id": "iccad1994:092",
+   "id": "iccad1994:098",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130331,7 +130810,7 @@
    ]
   },
   {
-   "id": "iccad1994:093",
+   "id": "iccad1994:099",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130357,7 +130836,7 @@
    ]
   },
   {
-   "id": "iccad1994:094",
+   "id": "iccad1994:100",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130379,7 +130858,7 @@
    ]
   },
   {
-   "id": "iccad1994:095",
+   "id": "iccad1994:101",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130397,7 +130876,7 @@
    ]
   },
   {
-   "id": "iccad1994:096",
+   "id": "iccad1994:102",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130415,7 +130894,7 @@
    ]
   },
   {
-   "id": "iccad1994:097",
+   "id": "iccad1994:103",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130433,7 +130912,7 @@
    ]
   },
   {
-   "id": "iccad1994:098",
+   "id": "iccad1994:104",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130451,7 +130930,7 @@
    ]
   },
   {
-   "id": "iccad1994:099",
+   "id": "iccad1994:105",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130473,7 +130952,7 @@
    ]
   },
   {
-   "id": "iccad1994:100",
+   "id": "iccad1994:106",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130495,7 +130974,7 @@
    ]
   },
   {
-   "id": "iccad1994:101",
+   "id": "iccad1994:107",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130513,7 +130992,7 @@
    ]
   },
   {
-   "id": "iccad1994:102",
+   "id": "iccad1994:108",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130527,7 +131006,7 @@
    ]
   },
   {
-   "id": "iccad1994:103",
+   "id": "iccad1994:109",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130545,7 +131024,7 @@
    ]
   },
   {
-   "id": "iccad1994:104",
+   "id": "iccad1994:110",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130563,7 +131042,7 @@
    ]
   },
   {
-   "id": "iccad1994:105",
+   "id": "iccad1994:111",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130581,7 +131060,7 @@
    ]
   },
   {
-   "id": "iccad1994:106",
+   "id": "iccad1994:112",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130599,7 +131078,7 @@
    ]
   },
   {
-   "id": "iccad1994:107",
+   "id": "iccad1994:113",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130617,7 +131096,7 @@
    ]
   },
   {
-   "id": "iccad1994:108",
+   "id": "iccad1994:114",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130639,7 +131118,7 @@
    ]
   },
   {
-   "id": "iccad1994:109",
+   "id": "iccad1994:115",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130653,7 +131132,7 @@
    ]
   },
   {
-   "id": "iccad1994:110",
+   "id": "iccad1994:116",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130671,7 +131150,7 @@
    ]
   },
   {
-   "id": "iccad1994:111",
+   "id": "iccad1994:117",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130685,7 +131164,7 @@
    ]
   },
   {
-   "id": "iccad1994:112",
+   "id": "iccad1994:118",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130707,7 +131186,7 @@
    ]
   },
   {
-   "id": "iccad1994:113",
+   "id": "iccad1994:119",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130725,7 +131204,7 @@
    ]
   },
   {
-   "id": "iccad1994:114",
+   "id": "iccad1994:120",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130751,7 +131230,7 @@
    ]
   },
   {
-   "id": "iccad1994:115",
+   "id": "iccad1994:121",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130769,7 +131248,7 @@
    ]
   },
   {
-   "id": "iccad1994:116",
+   "id": "iccad1994:122",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130787,7 +131266,7 @@
    ]
   },
   {
-   "id": "iccad1994:117",
+   "id": "iccad1994:123",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130809,7 +131288,7 @@
    ]
   },
   {
-   "id": "iccad1994:118",
+   "id": "iccad1994:124",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130831,7 +131310,7 @@
    ]
   },
   {
-   "id": "iccad1994:119",
+   "id": "iccad1994:125",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130853,7 +131332,7 @@
    ]
   },
   {
-   "id": "iccad1994:120",
+   "id": "iccad1994:126",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -130875,7 +131354,7 @@
    ]
   },
   {
-   "id": "iccad1994:121",
+   "id": "iccad1994:127",
    "edition": 13,
    "year": 1994,
    "kind": "paper",
@@ -152366,6 +152845,200 @@
    "id": "iccad2004:000",
    "edition": 23,
    "year": 2004,
+   "kind": "keynote",
+   "title": "Problems or opportunities? Beyond the 90nm frontier",
+   "session": "",
+   "people": [
+    {
+     "id": "name:p-rickert",
+     "as_printed": "P. Rickert"
+    }
+   ]
+  },
+  {
+   "id": "iccad2004:001",
+   "edition": 23,
+   "year": 2004,
+   "kind": "panel",
+   "title": "Divine for dollars (Monday panel)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:s-kong",
+     "as_printed": "S. Kong"
+    },
+    {
+     "id": "name:seth-copen-goldstein-dblpgxscgoldstein",
+     "as_printed": "S.C. Goldstein"
+    },
+    {
+     "id": "name:m-mcdermott",
+     "as_printed": "M. McDermott"
+    },
+    {
+     "id": "name:borivoje-nikolic-dblpeaxgjji",
+     "as_printed": "B. Nikolic"
+    },
+    {
+     "id": "name:k-pister",
+     "as_printed": "K. Pister"
+    },
+    {
+     "id": "name:s-teig",
+     "as_printed": "S. Teig"
+    }
+   ]
+  },
+  {
+   "id": "iccad2004:002",
+   "edition": 23,
+   "year": 2004,
+   "kind": "panel",
+   "title": "IC design in 65 nm and beyond: evolution or revolution? (Sunday panel)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:john-m-cohn-dblpdfxgdh",
+     "as_printed": "J. Cohn"
+    },
+    {
+     "id": "name:u-fassnacht",
+     "as_printed": "U. Fassnacht"
+    },
+    {
+     "id": "name:jamil-kawa-dblpiexcidh",
+     "as_printed": "J. Kawa"
+    },
+    {
+     "id": "name:sani-r-nassif-dblpehxciej",
+     "as_printed": "S.B. Nassif"
+    },
+    {
+     "id": "name:ralph-h-j-m-otten-dblpabxbfej",
+     "as_printed": "R. Otten"
+    },
+    {
+     "id": "name:wayne-h-wolf-dblpdhgxgfgg",
+     "as_printed": "W. Wolf"
+    },
+    {
+     "id": "name:yervant-zorian-dblpaixdjhc",
+     "as_printed": "Y. Zorian"
+    }
+   ]
+  },
+  {
+   "id": "iccad2004:003",
+   "edition": 23,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Tutorial 1: Best practices in low power design. 1. Power reduction techniques",
+   "session": "",
+   "people": [
+    {
+     "id": "name:enrico-macii-dblpjhxggei",
+     "as_printed": "E. Macii"
+    },
+    {
+     "id": "name:massoud-pedram-dblppxmassoudpedram",
+     "as_printed": "M. Pedram"
+    }
+   ]
+  },
+  {
+   "id": "iccad2004:004",
+   "edition": 23,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Tutorial 2: Physical design at 90nm and beyond",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-b-kahng-dblpkxandrewbkahng",
+     "as_printed": "A.B. Kahng"
+    },
+    {
+     "id": "name:p-j-osler",
+     "as_printed": "P.J. Osler"
+    }
+   ]
+  },
+  {
+   "id": "iccad2004:005",
+   "edition": 23,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Tutorial 3: Signal integrity and reliability of integrated circuits: practical considerations at 130nm and below",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ken-tseng-dblpcdxbjjb",
+     "as_printed": "K. Tseng"
+    },
+    {
+     "id": "name:s-m-alam",
+     "as_printed": "S.M. Alam"
+    }
+   ]
+  },
+  {
+   "id": "iccad2004:006",
+   "edition": 23,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Tutorial 4: Best practices in low-power design. 2. Industrial power reduction experiences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vivek-de-dblpjhxddde",
+     "as_printed": "Vivek De"
+    },
+    {
+     "id": "name:r-zafalon",
+     "as_printed": "R. Zafalon"
+    }
+   ]
+  },
+  {
+   "id": "iccad2004:007",
+   "edition": 23,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Tutorial 5: Challenges and solutions in the design of high-frequency global clock distributions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:phillip-j-restle-dblprxphilliprestle",
+     "as_printed": "P. Restle"
+    },
+    {
+     "id": "name:kenneth-l-shepard-dblpdhxjah",
+     "as_printed": "K. Shepard"
+    }
+   ]
+  },
+  {
+   "id": "iccad2004:008",
+   "edition": 23,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Tutorial 6: What's new in algorithms for CAD since you left school?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stephen-p-boyd-dblpbxspboyd",
+     "as_printed": "S. Boyd"
+    },
+    {
+     "id": "name:sachin-s-sapatnekar-dblpsxsachinssapatnekar",
+     "as_printed": "S. Sapatnekar"
+    }
+   ]
+  },
+  {
+   "id": "iccad2004:009",
+   "edition": 23,
+   "year": 2004,
    "kind": "paper",
    "title": "Asymptotic probability extraction for non-normal distributions of circuit performance",
    "session": "",
@@ -152389,7 +153062,7 @@
    ]
   },
   {
-   "id": "iccad2004:001",
+   "id": "iccad2004:010",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152411,7 +153084,7 @@
    ]
   },
   {
-   "id": "iccad2004:002",
+   "id": "iccad2004:011",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152429,7 +153102,7 @@
    ]
   },
   {
-   "id": "iccad2004:003",
+   "id": "iccad2004:012",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152447,7 +153120,7 @@
    ]
   },
   {
-   "id": "iccad2004:004",
+   "id": "iccad2004:013",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152473,7 +153146,7 @@
    ]
   },
   {
-   "id": "iccad2004:005",
+   "id": "iccad2004:014",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152495,7 +153168,7 @@
    ]
   },
   {
-   "id": "iccad2004:006",
+   "id": "iccad2004:015",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152513,7 +153186,7 @@
    ]
   },
   {
-   "id": "iccad2004:007",
+   "id": "iccad2004:016",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152527,7 +153200,7 @@
    ]
   },
   {
-   "id": "iccad2004:008",
+   "id": "iccad2004:017",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152553,7 +153226,7 @@
    ]
   },
   {
-   "id": "iccad2004:009",
+   "id": "iccad2004:018",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152571,7 +153244,7 @@
    ]
   },
   {
-   "id": "iccad2004:010",
+   "id": "iccad2004:019",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152605,7 +153278,7 @@
    ]
   },
   {
-   "id": "iccad2004:011",
+   "id": "iccad2004:020",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152619,7 +153292,7 @@
    ]
   },
   {
-   "id": "iccad2004:012",
+   "id": "iccad2004:021",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152637,7 +153310,7 @@
    ]
   },
   {
-   "id": "iccad2004:013",
+   "id": "iccad2004:022",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152659,7 +153332,7 @@
    ]
   },
   {
-   "id": "iccad2004:014",
+   "id": "iccad2004:023",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152677,7 +153350,7 @@
    ]
   },
   {
-   "id": "iccad2004:015",
+   "id": "iccad2004:024",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152711,7 +153384,7 @@
    ]
   },
   {
-   "id": "iccad2004:016",
+   "id": "iccad2004:025",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152729,7 +153402,7 @@
    ]
   },
   {
-   "id": "iccad2004:017",
+   "id": "iccad2004:026",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152755,7 +153428,7 @@
    ]
   },
   {
-   "id": "iccad2004:018",
+   "id": "iccad2004:027",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152781,7 +153454,7 @@
    ]
   },
   {
-   "id": "iccad2004:019",
+   "id": "iccad2004:028",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152799,7 +153472,7 @@
    ]
   },
   {
-   "id": "iccad2004:020",
+   "id": "iccad2004:029",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152821,7 +153494,7 @@
    ]
   },
   {
-   "id": "iccad2004:021",
+   "id": "iccad2004:030",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152847,7 +153520,7 @@
    ]
   },
   {
-   "id": "iccad2004:022",
+   "id": "iccad2004:031",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152869,7 +153542,7 @@
    ]
   },
   {
-   "id": "iccad2004:023",
+   "id": "iccad2004:032",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152887,7 +153560,7 @@
    ]
   },
   {
-   "id": "iccad2004:024",
+   "id": "iccad2004:033",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152925,7 +153598,7 @@
    ]
   },
   {
-   "id": "iccad2004:025",
+   "id": "iccad2004:034",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152947,7 +153620,7 @@
    ]
   },
   {
-   "id": "iccad2004:026",
+   "id": "iccad2004:035",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152969,7 +153642,7 @@
    ]
   },
   {
-   "id": "iccad2004:027",
+   "id": "iccad2004:036",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -152991,7 +153664,7 @@
    ]
   },
   {
-   "id": "iccad2004:028",
+   "id": "iccad2004:037",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153009,7 +153682,7 @@
    ]
   },
   {
-   "id": "iccad2004:029",
+   "id": "iccad2004:038",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153051,7 +153724,7 @@
    ]
   },
   {
-   "id": "iccad2004:030",
+   "id": "iccad2004:039",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153085,7 +153758,7 @@
    ]
   },
   {
-   "id": "iccad2004:031",
+   "id": "iccad2004:040",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153107,7 +153780,7 @@
    ]
   },
   {
-   "id": "iccad2004:032",
+   "id": "iccad2004:041",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153125,7 +153798,7 @@
    ]
   },
   {
-   "id": "iccad2004:033",
+   "id": "iccad2004:042",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153143,7 +153816,7 @@
    ]
   },
   {
-   "id": "iccad2004:034",
+   "id": "iccad2004:043",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153165,7 +153838,7 @@
    ]
   },
   {
-   "id": "iccad2004:035",
+   "id": "iccad2004:044",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153183,7 +153856,7 @@
    ]
   },
   {
-   "id": "iccad2004:036",
+   "id": "iccad2004:045",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153201,7 +153874,7 @@
    ]
   },
   {
-   "id": "iccad2004:037",
+   "id": "iccad2004:046",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153219,7 +153892,7 @@
    ]
   },
   {
-   "id": "iccad2004:038",
+   "id": "iccad2004:047",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153241,7 +153914,7 @@
    ]
   },
   {
-   "id": "iccad2004:039",
+   "id": "iccad2004:048",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153263,7 +153936,7 @@
    ]
   },
   {
-   "id": "iccad2004:040",
+   "id": "iccad2004:049",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153281,7 +153954,7 @@
    ]
   },
   {
-   "id": "iccad2004:041",
+   "id": "iccad2004:050",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153307,7 +153980,7 @@
    ]
   },
   {
-   "id": "iccad2004:042",
+   "id": "iccad2004:051",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153329,7 +154002,7 @@
    ]
   },
   {
-   "id": "iccad2004:043",
+   "id": "iccad2004:052",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153347,7 +154020,7 @@
    ]
   },
   {
-   "id": "iccad2004:044",
+   "id": "iccad2004:053",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153369,7 +154042,7 @@
    ]
   },
   {
-   "id": "iccad2004:045",
+   "id": "iccad2004:054",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153391,7 +154064,7 @@
    ]
   },
   {
-   "id": "iccad2004:046",
+   "id": "iccad2004:055",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153417,7 +154090,7 @@
    ]
   },
   {
-   "id": "iccad2004:047",
+   "id": "iccad2004:056",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153443,7 +154116,7 @@
    ]
   },
   {
-   "id": "iccad2004:048",
+   "id": "iccad2004:057",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153473,7 +154146,7 @@
    ]
   },
   {
-   "id": "iccad2004:049",
+   "id": "iccad2004:058",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153499,7 +154172,7 @@
    ]
   },
   {
-   "id": "iccad2004:050",
+   "id": "iccad2004:059",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153513,7 +154186,7 @@
    ]
   },
   {
-   "id": "iccad2004:051",
+   "id": "iccad2004:060",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153531,7 +154204,7 @@
    ]
   },
   {
-   "id": "iccad2004:052",
+   "id": "iccad2004:061",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153549,7 +154222,7 @@
    ]
   },
   {
-   "id": "iccad2004:053",
+   "id": "iccad2004:062",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153579,7 +154252,7 @@
    ]
   },
   {
-   "id": "iccad2004:054",
+   "id": "iccad2004:063",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153601,7 +154274,7 @@
    ]
   },
   {
-   "id": "iccad2004:055",
+   "id": "iccad2004:064",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153623,7 +154296,7 @@
    ]
   },
   {
-   "id": "iccad2004:056",
+   "id": "iccad2004:065",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153641,7 +154314,7 @@
    ]
   },
   {
-   "id": "iccad2004:057",
+   "id": "iccad2004:066",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153671,7 +154344,7 @@
    ]
   },
   {
-   "id": "iccad2004:058",
+   "id": "iccad2004:067",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153693,7 +154366,7 @@
    ]
   },
   {
-   "id": "iccad2004:059",
+   "id": "iccad2004:068",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153715,7 +154388,7 @@
    ]
   },
   {
-   "id": "iccad2004:060",
+   "id": "iccad2004:069",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153733,7 +154406,7 @@
    ]
   },
   {
-   "id": "iccad2004:061",
+   "id": "iccad2004:070",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153755,7 +154428,7 @@
    ]
   },
   {
-   "id": "iccad2004:062",
+   "id": "iccad2004:071",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153773,7 +154446,7 @@
    ]
   },
   {
-   "id": "iccad2004:063",
+   "id": "iccad2004:072",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153791,7 +154464,7 @@
    ]
   },
   {
-   "id": "iccad2004:064",
+   "id": "iccad2004:073",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153813,7 +154486,7 @@
    ]
   },
   {
-   "id": "iccad2004:065",
+   "id": "iccad2004:074",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153835,7 +154508,7 @@
    ]
   },
   {
-   "id": "iccad2004:066",
+   "id": "iccad2004:075",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153853,7 +154526,7 @@
    ]
   },
   {
-   "id": "iccad2004:067",
+   "id": "iccad2004:076",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153871,7 +154544,7 @@
    ]
   },
   {
-   "id": "iccad2004:068",
+   "id": "iccad2004:077",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153897,7 +154570,7 @@
    ]
   },
   {
-   "id": "iccad2004:069",
+   "id": "iccad2004:078",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153919,7 +154592,7 @@
    ]
   },
   {
-   "id": "iccad2004:070",
+   "id": "iccad2004:079",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153941,7 +154614,7 @@
    ]
   },
   {
-   "id": "iccad2004:071",
+   "id": "iccad2004:080",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153955,7 +154628,7 @@
    ]
   },
   {
-   "id": "iccad2004:072",
+   "id": "iccad2004:081",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153977,7 +154650,7 @@
    ]
   },
   {
-   "id": "iccad2004:073",
+   "id": "iccad2004:082",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -153995,7 +154668,7 @@
    ]
   },
   {
-   "id": "iccad2004:074",
+   "id": "iccad2004:083",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154017,7 +154690,7 @@
    ]
   },
   {
-   "id": "iccad2004:075",
+   "id": "iccad2004:084",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154039,7 +154712,7 @@
    ]
   },
   {
-   "id": "iccad2004:076",
+   "id": "iccad2004:085",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154057,7 +154730,7 @@
    ]
   },
   {
-   "id": "iccad2004:077",
+   "id": "iccad2004:086",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154075,7 +154748,7 @@
    ]
   },
   {
-   "id": "iccad2004:078",
+   "id": "iccad2004:087",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154093,7 +154766,7 @@
    ]
   },
   {
-   "id": "iccad2004:079",
+   "id": "iccad2004:088",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154115,7 +154788,7 @@
    ]
   },
   {
-   "id": "iccad2004:080",
+   "id": "iccad2004:089",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154133,7 +154806,7 @@
    ]
   },
   {
-   "id": "iccad2004:081",
+   "id": "iccad2004:090",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154163,7 +154836,7 @@
    ]
   },
   {
-   "id": "iccad2004:082",
+   "id": "iccad2004:091",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154181,7 +154854,7 @@
    ]
   },
   {
-   "id": "iccad2004:083",
+   "id": "iccad2004:092",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154199,7 +154872,7 @@
    ]
   },
   {
-   "id": "iccad2004:084",
+   "id": "iccad2004:093",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154221,7 +154894,7 @@
    ]
   },
   {
-   "id": "iccad2004:085",
+   "id": "iccad2004:094",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154239,7 +154912,7 @@
    ]
   },
   {
-   "id": "iccad2004:086",
+   "id": "iccad2004:095",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154257,7 +154930,7 @@
    ]
   },
   {
-   "id": "iccad2004:087",
+   "id": "iccad2004:096",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154275,7 +154948,7 @@
    ]
   },
   {
-   "id": "iccad2004:088",
+   "id": "iccad2004:097",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154293,7 +154966,7 @@
    ]
   },
   {
-   "id": "iccad2004:089",
+   "id": "iccad2004:098",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154319,7 +154992,7 @@
    ]
   },
   {
-   "id": "iccad2004:090",
+   "id": "iccad2004:099",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154337,7 +155010,7 @@
    ]
   },
   {
-   "id": "iccad2004:091",
+   "id": "iccad2004:100",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154359,7 +155032,7 @@
    ]
   },
   {
-   "id": "iccad2004:092",
+   "id": "iccad2004:101",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154393,7 +155066,7 @@
    ]
   },
   {
-   "id": "iccad2004:093",
+   "id": "iccad2004:102",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154415,7 +155088,7 @@
    ]
   },
   {
-   "id": "iccad2004:094",
+   "id": "iccad2004:103",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154429,7 +155102,7 @@
    ]
   },
   {
-   "id": "iccad2004:095",
+   "id": "iccad2004:104",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154455,7 +155128,7 @@
    ]
   },
   {
-   "id": "iccad2004:096",
+   "id": "iccad2004:105",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154477,7 +155150,7 @@
    ]
   },
   {
-   "id": "iccad2004:097",
+   "id": "iccad2004:106",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154503,7 +155176,7 @@
    ]
   },
   {
-   "id": "iccad2004:098",
+   "id": "iccad2004:107",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154521,7 +155194,7 @@
    ]
   },
   {
-   "id": "iccad2004:099",
+   "id": "iccad2004:108",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154539,7 +155212,7 @@
    ]
   },
   {
-   "id": "iccad2004:100",
+   "id": "iccad2004:109",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154557,7 +155230,7 @@
    ]
   },
   {
-   "id": "iccad2004:101",
+   "id": "iccad2004:110",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154571,7 +155244,7 @@
    ]
   },
   {
-   "id": "iccad2004:102",
+   "id": "iccad2004:111",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154601,7 +155274,7 @@
    ]
   },
   {
-   "id": "iccad2004:103",
+   "id": "iccad2004:112",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154627,7 +155300,7 @@
    ]
   },
   {
-   "id": "iccad2004:104",
+   "id": "iccad2004:113",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154653,7 +155326,7 @@
    ]
   },
   {
-   "id": "iccad2004:105",
+   "id": "iccad2004:114",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154675,7 +155348,7 @@
    ]
   },
   {
-   "id": "iccad2004:106",
+   "id": "iccad2004:115",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154693,7 +155366,7 @@
    ]
   },
   {
-   "id": "iccad2004:107",
+   "id": "iccad2004:116",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154707,7 +155380,7 @@
    ]
   },
   {
-   "id": "iccad2004:108",
+   "id": "iccad2004:117",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154729,7 +155402,7 @@
    ]
   },
   {
-   "id": "iccad2004:109",
+   "id": "iccad2004:118",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154747,7 +155420,7 @@
    ]
   },
   {
-   "id": "iccad2004:110",
+   "id": "iccad2004:119",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154765,7 +155438,7 @@
    ]
   },
   {
-   "id": "iccad2004:111",
+   "id": "iccad2004:120",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154787,7 +155460,7 @@
    ]
   },
   {
-   "id": "iccad2004:112",
+   "id": "iccad2004:121",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154809,7 +155482,7 @@
    ]
   },
   {
-   "id": "iccad2004:113",
+   "id": "iccad2004:122",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154835,7 +155508,7 @@
    ]
   },
   {
-   "id": "iccad2004:114",
+   "id": "iccad2004:123",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154861,7 +155534,7 @@
    ]
   },
   {
-   "id": "iccad2004:115",
+   "id": "iccad2004:124",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154879,7 +155552,7 @@
    ]
   },
   {
-   "id": "iccad2004:116",
+   "id": "iccad2004:125",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154897,7 +155570,7 @@
    ]
   },
   {
-   "id": "iccad2004:117",
+   "id": "iccad2004:126",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154915,7 +155588,7 @@
    ]
   },
   {
-   "id": "iccad2004:118",
+   "id": "iccad2004:127",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154937,7 +155610,7 @@
    ]
   },
   {
-   "id": "iccad2004:119",
+   "id": "iccad2004:128",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154955,7 +155628,7 @@
    ]
   },
   {
-   "id": "iccad2004:120",
+   "id": "iccad2004:129",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154973,7 +155646,7 @@
    ]
   },
   {
-   "id": "iccad2004:121",
+   "id": "iccad2004:130",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -154995,7 +155668,7 @@
    ]
   },
   {
-   "id": "iccad2004:122",
+   "id": "iccad2004:131",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -155017,7 +155690,7 @@
    ]
   },
   {
-   "id": "iccad2004:123",
+   "id": "iccad2004:132",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -155043,7 +155716,7 @@
    ]
   },
   {
-   "id": "iccad2004:124",
+   "id": "iccad2004:133",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -155065,7 +155738,7 @@
    ]
   },
   {
-   "id": "iccad2004:125",
+   "id": "iccad2004:134",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -155079,7 +155752,7 @@
    ]
   },
   {
-   "id": "iccad2004:126",
+   "id": "iccad2004:135",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -155101,7 +155774,7 @@
    ]
   },
   {
-   "id": "iccad2004:127",
+   "id": "iccad2004:136",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -155123,7 +155796,7 @@
    ]
   },
   {
-   "id": "iccad2004:128",
+   "id": "iccad2004:137",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -155157,7 +155830,7 @@
    ]
   },
   {
-   "id": "iccad2004:129",
+   "id": "iccad2004:138",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -155171,7 +155844,7 @@
    ]
   },
   {
-   "id": "iccad2004:130",
+   "id": "iccad2004:139",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -155189,7 +155862,7 @@
    ]
   },
   {
-   "id": "iccad2004:131",
+   "id": "iccad2004:140",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -155211,7 +155884,7 @@
    ]
   },
   {
-   "id": "iccad2004:132",
+   "id": "iccad2004:141",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -155233,7 +155906,7 @@
    ]
   },
   {
-   "id": "iccad2004:133",
+   "id": "iccad2004:142",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -155259,7 +155932,7 @@
    ]
   },
   {
-   "id": "iccad2004:134",
+   "id": "iccad2004:143",
    "edition": 23,
    "year": 2004,
    "kind": "paper",
@@ -168389,6 +169062,32 @@
     {
      "id": "name:jaijeet-s-roychowdhury-dblpeaxbgja",
      "as_printed": "Jaijeet S. Roychowdhury"
+    }
+   ]
+  },
+  {
+   "id": "iccad2008:136",
+   "edition": 27,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Special Issues in Flash",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tei-wei-kuo-dblpahxdbib",
+     "as_printed": "Tei-Wei Kuo"
+    },
+    {
+     "id": "name:yuan-hao-chang-dblpejxcdjf",
+     "as_printed": "Yuan-Hao Chang"
+    },
+    {
+     "id": "name:po-chun-huang",
+     "as_printed": "Po-Chun Huang"
+    },
+    {
+     "id": "name:che-wei-chang",
+     "as_printed": "Che-Wei Chang"
     }
    ]
   },

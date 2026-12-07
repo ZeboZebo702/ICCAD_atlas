@@ -27,8 +27,12 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
   `tools/import_dblp.py` turns it into one text file per year in [`data/programs/`](data/programs/).
   Panels and keynotes are marked as such and counted apart from the papers; papers of workshops held
   together with ICCAD are left out.
-- **Dates and places** of the conferences: the dblp records of the proceedings for 1988-2025, and the
-  ICCAD site (https://iccad.com/) for 2026.
+- **Papers that dblp misses**: every year was compared with Crossref (the DOI registry of the IEEE and ACM
+  proceedings). Eight papers missing in dblp (seven of 1993, one of 2008) and the tutorials, keynotes and
+  panels printed on the front pages of the 1994 and 2004 proceedings are added from Crossref:
+  they are listed in [`data/additions.tsv`](data/additions.tsv).
+- **Dates and places** of the conferences: library records of the printed digests (HathiTrust) for 1983-1987,
+  the dblp records of the proceedings for 1988-2025, and the ICCAD site (https://iccad.com/) for 2026.
   They are in [`data/workshops.yaml`](data/workshops.yaml).
 
 ## How a person is found
@@ -41,7 +45,8 @@ so that every user of dblp gets the fix.
 
 ## Not in yet
 
-- ICCAD 1982-1987 and ICCAD 2026 (not in dblp yet).
+- ICCAD 1982-1987: the digests of these years exist only in print, so their papers are not in yet.
+- ICCAD 2026 (not in dblp yet).
 - Sessions, session chairs and most keynotes (dblp lists the papers only).
 - Affiliations.
 
@@ -60,6 +65,7 @@ across conferences.
 | `data/atlas.yaml` | settings of this atlas: name, links, texts of the page |
 | `data/programs/iccad<year>.txt` | the papers of one conference ([format](data/programs/README.md)) |
 | `data/workshops.yaml` | number, year, dates and place of every ICCAD |
+| `data/additions.tsv` | papers and talks that dblp misses, added from Crossref |
 | `data/people.yaml` | fixes to dblp, and the dblp id of every person |
 | `data/authors.csv` | one line per person: name, papers, co-authors, group |
 | `data/papers.csv` | one line per paper |

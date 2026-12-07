@@ -646,6 +646,7 @@ edition,year,kind,title,people,session,programme
 12,1993,paper,Efficient estimation of dynamic power consumption under a real delay model,Chi-Ying Tsui; Massoud Pedram; Alvin M. Despain,,iccad1993.txt
 12,1993,paper,Architecture and routability analysis for row-based FPGAs,Massoud Pedram; Bahman S. Nobandegani; Bryan Preas,,iccad1993.txt
 12,1993,paper,Partitioning with cone structures,Gabriele Saucier; Daniel R. Brasen; J. P. Hiol,,iccad1993.txt
+12,1993,paper,A timing driven N-way chip and multi-chip partitioner,Kaushik Roy; Carl Sechen,,iccad1993.txt
 12,1993,paper,Polynomial algorithms for the synthesis for hazard-free circuits from signal transition graphs,Enric Pastor; Jordi Cortadella,,iccad1993.txt
 12,1993,paper,Unifying synchronous/asynchronous state machine synthesis,Kenneth Y. Yun; David L. Dill,,iccad1993.txt
 12,1993,paper,Efficient verification of determinate speed-independent circuits,Peter A. Beerel; Jerry R. Burch; Teresa H.-Y. Meng,,iccad1993.txt
@@ -694,6 +695,12 @@ edition,year,kind,title,people,session,programme
 12,1993,paper,Verification of large synthesized designs,Daniel Brand,,iccad1993.txt
 12,1993,paper,HANNIBAL: an efficient tool for logic verification based on recursive learning,Wolfgang Kunz,,iccad1993.txt
 12,1993,paper,Probabilistic construction and manipulation of free Boolean diagrams,Amelia Shen; Srinivas Devadas; Abhijit Ghosh,,iccad1993.txt
+12,1993,paper,Wire Length And Delay Minimization In General Clock Net Routing,Nan-Chi Chou; Chung-Kuan Cheng,,iccad1993.txt
+12,1993,paper,Skew And Delay Optimization For Reliable Buffered Clock Trees,Satyamurthy Pullela; Noel Menezes; J. Omar; Lawrence T. Pileggi,,iccad1993.txt
+12,1993,paper,Delay Minimization For Zero-skew Routing,Masato Edahiro,,iccad1993.txt
+12,1993,paper,How To Do Weighted Random Testing For Bist?,J. Hartmann; G. Kemnitz,,iccad1993.txt
+12,1993,paper,An Efficient Bist Scheme Based On Reseeding Of Multiple Polynomial Linear Feedback Shift Registers,Srikanth Venkataraman; Janusz Rajski; Sybille Hellebrand; Steffen Tarnick,,iccad1993.txt
+12,1993,paper,Cellular Automata Synthesis Based On Precomputed Test Vectors For Built-in Self-test,S. Boubezari; Bozena Kaminska,,iccad1993.txt
 12,1993,paper,Tree-based mapping of algorithms to predefined structures,Peter Marwedel,,iccad1993.txt
 12,1993,paper,Hardware/software resolution of pipeline hazards in pipeline synthesis of instruction set processors,Ing-Jer Huang; Alvin M. Despain,,iccad1993.txt
 12,1993,paper,Rapid prototyping of microprocessor-based systems,Raj S. Mitra; Biswaroop Guha; Anupam Basu,,iccad1993.txt
@@ -727,6 +734,12 @@ edition,year,kind,title,people,session,programme
 12,1993,paper,Hierarchical extraction of 3D interconnect capacitances in large regular VLSI structures,Arjan J. van Genderen; N. P. van der Meijs,,iccad1993.txt
 12,1993,paper,A fast algorithm for VLSI net extraction,Mario Alberto López; Ravi Janardan; Sartaj K. Sahni,,iccad1993.txt
 12,1993,paper,A new feed-through assignment algorithm based on a flow model,Takumi Okamoto; Masaki Ishikawa; Tomoyuki Fujita,,iccad1993.txt
+13,1994,talk,"CAD Profession: Facts, Trends And Illusions",Daniel Gajski,,iccad1994.txt
+13,1994,talk,Future Of ICCAD: Teenage Years,Daniel Gajski,,iccad1994.txt
+13,1994,talk,Tutorial: Behavioral Synthesis From Research To Production Use,Reinaldo A. Bergamaschi; Raul Camposano,,iccad1994.txt
+13,1994,talk,"Tutorial: CAD Tools For Mixed-signal Simulation, Synthesis And Layout",Georges G. E. Gielen; Willy M. C. Sansen; P. Reynaert,,iccad1994.txt
+13,1994,talk,Tutorial: Design Solutions And Challenges For Low Power Systems,Massoud Pedram; Jan M. Rabaey,,iccad1994.txt
+13,1994,talk,"Tutorial: Digital Circuit Interconnect: Issues, Models, Analysis And Design",I. Young; Lawrence T. Pileggi; John M. Cohn,,iccad1994.txt
 13,1994,paper,Perturb and simplify: multi-level boolean network optimizer,Shih-Chieh Chang; Malgorzata Marek-Sadowska,,iccad1994.txt
 13,1994,paper,Multi-level logic optimization by implication analysis,Wolfgang Kunz; Premachandran R. Menon,,iccad1994.txt
 13,1994,paper,Incremental synthesis,Daniel Brand; Anthony D. Drumm; Sandip Kundu; Prakash Narain,,iccad1994.txt
@@ -1852,6 +1865,15 @@ edition,year,kind,title,people,session,programme
 22,2003,paper,A Statistical Gate-Delay Model Considering Intra-Gate Variability,Ken-ichi Okada; Kento Yamaoka; Hidetoshi Onodera,,iccad2003.txt
 22,2003,paper,Statistical Clock Skew Analysis Considering Intra-Die Process Variations,Aseem Agarwal; David T. Blaauw; Vladimir Zolotov,,iccad2003.txt
 22,2003,paper,SOI Transistor Model for Fast Transient Simulation,D. Nadezhin; Sergey Gavrilov; Alexey Glebov; Y. Egorov; Vladimir Zolotov; David T. Blaauw; Rajendran Panda; Murat R. Becer; Alexandre Ardelea; A. Patel,,iccad2003.txt
+23,2004,keynote,Problems or opportunities? Beyond the 90nm frontier,P. Rickert,,iccad2004.txt
+23,2004,panel,Divine for dollars (Monday panel),S. Kong; Seth Copen Goldstein; M. McDermott; Borivoje Nikolic; K. Pister; S. Teig,,iccad2004.txt
+23,2004,panel,IC design in 65 nm and beyond: evolution or revolution? (Sunday panel),John M. Cohn; U. Fassnacht; Jamil Kawa; Sani R. Nassif; Ralph H. J. M. Otten; Wayne H. Wolf; Yervant Zorian,,iccad2004.txt
+23,2004,talk,Tutorial 1: Best practices in low power design. 1. Power reduction techniques,Enrico Macii; Massoud Pedram,,iccad2004.txt
+23,2004,talk,Tutorial 2: Physical design at 90nm and beyond,Andrew B. Kahng; P.J. Osler,,iccad2004.txt
+23,2004,talk,Tutorial 3: Signal integrity and reliability of integrated circuits: practical considerations at 130nm and below,Ken Tseng; S.M. Alam,,iccad2004.txt
+23,2004,talk,Tutorial 4: Best practices in low-power design. 2. Industrial power reduction experiences,Vivek De; R. Zafalon,,iccad2004.txt
+23,2004,talk,Tutorial 5: Challenges and solutions in the design of high-frequency global clock distributions,Phillip J. Restle; Kenneth L. Shepard,,iccad2004.txt
+23,2004,talk,Tutorial 6: What's new in algorithms for CAD since you left school?,Stephen P. Boyd; Sachin S. Sapatnekar,,iccad2004.txt
 23,2004,paper,Asymptotic probability extraction for non-normal distributions of circuit performance,Xin Li; Jiayong Le; Padmini Gopalakrishnan; Lawrence T. Pileggi,,iccad2004.txt
 23,2004,paper,Statistical design and optimization of SRAM cell for yield enhancement,Saibal Mukhopadhyay; Hamid Mahmoodi-Meimand; Kaushik Roy,,iccad2004.txt
 23,2004,paper,Gate sizing for crosstalk reduction under timing constraints by Lagrangian relaxation,Debjit Sinha; Hai Zhou,,iccad2004.txt
@@ -2557,6 +2579,7 @@ edition,year,kind,title,people,session,programme
 27,2008,paper,Frequency-aware PPV: a robust phase macromodel for accurate oscillator noise analysis,Xiaolue Lai,,iccad2008.txt
 27,2008,paper,Smoothed form of nonlinear phase macromodel for oscillators,Mark M. Gourary; Sergey G. Rusakov; Sergey L. Ulyanov; Michael M. Zharov; Brian J. Mulvaney; Kiran K. Gullapalli,,iccad2008.txt
 27,2008,paper,Comprehensive procedure for fast and accurate coupled oscillator network simulation,Prateek Bhansali; Shweta Srivastava; Xiaolue Lai; Jaijeet S. Roychowdhury,,iccad2008.txt
+27,2008,paper,Special Issues in Flash,Tei-Wei Kuo; Yuan-Hao Chang; Po-Chun Huang; Che-Wei Chang,,iccad2008.txt
 28,2009,paper,First steps towards SAT-based formal analog verification,Saurabh K. Tiwary; Anubhav Gupta; Joel R. Phillips; Claudio Pinello; Radu Zlatanovici,,iccad2009.txt
 28,2009,paper,Interpolant generation without constructing resolution graph,Chih-Jen Hsu; Shao-Lun Huang; Chi-An Wu; Chung-Yang Huang,,iccad2009.txt
 28,2009,paper,A scalable decision procedure for fixed-width bit-vectors,Roberto Bruttomesso; Natasha Sharygina,,iccad2009.txt

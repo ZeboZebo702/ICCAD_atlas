@@ -3,6 +3,7 @@
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
 # GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
+# added (not in dblp): Special Issues in Flash (missing in dblp (checked against Crossref 2026-12-07))
 CAD for displays! | Mary Lou Jepsen {Mary Lou Jepsen Dblpgcxbjib}
 Network flow-based power optimization under timing constraints in MSV-driven floorplanning | Qiang Ma {Qiang Ma Dblpmxqiangmac}; Evangeline F. Y. Young {Evangeline F. Y. Young Dblpyxefyyoung}
 What can brain researchers learn from computer engineers and vice versa? | Dmitri "Mitya" Chklovskii {Dmitri "Mitya" Chklovskii Dblpagxchjg}
@@ -139,3 +140,4 @@ Context-sensitive static transistor-level IR analysis | Weiqing Guo {Weiqing Guo
 Frequency-aware PPV: a robust phase macromodel for accurate oscillator noise analysis | Xiaolue Lai {Xiaolue Lai Dblpgfxdjeb}
 Smoothed form of nonlinear phase macromodel for oscillators | Mark M. Gourary {Mark M. Gourary Dblpihxdhbf}; Sergey G. Rusakov {Sergey G. Rusakov Dblpfaxbhih}; Sergey L. Ulyanov {Sergey L. Ulyanov Dblpagxbggf}; Michael M. Zharov {Michael M. Zharov Dblpddxbfig}; Brian J. Mulvaney {Brian J. Mulvaney Dblpdbxfdac}; Kiran K. Gullapalli {Kiran K. Gullapalli Dblphgxchhj}
 Comprehensive procedure for fast and accurate coupled oscillator network simulation | Prateek Bhansali {Prateek Bhansali Dblpjdxeigb}; Shweta Srivastava {Shweta Srivastava Dblpfcxgfe}; Xiaolue Lai {Xiaolue Lai Dblpgfxdjeb}; Jaijeet S. Roychowdhury {Jaijeet S. Roychowdhury Dblpeaxbgja}
+Special Issues in Flash | Tei-Wei Kuo {Tei-Wei Kuo Dblpahxdbib}; Yuan-Hao Chang {Yuan-Hao Chang Dblpejxcdjf}; Po-Chun Huang; Che-Wei Chang
