@@ -1,0 +1,129 @@
+# ICCAD 1990
+# source: https://dblp.org/db/conf/iccad/ (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
+# Left out: 0 records with no authors.
+A Routing Algorithm for Harvesting Multipipeline Arrays with Small Intercell and Pipeline Delays | Peter Koo {Peter Koo Dblpadxecaj}; Fabrizio Lombardi {Fabrizio Lombardi Dblplxfabriziolombardi}; Donatella Sciuto {Donatella Sciuto Dblpdbxbjbd}
+Topological Routing Using Geometric Information | Shinichiro Haruyama {Shinichiro Haruyama Dblpeexgfj}; D. F. Wong {Martin D. F. Wong Dblpwxmartindfwong}; Donald S. Fussell {Donald S. Fussell Dblpfxdonaldsfussell}
+An Optimal Channel Pin Assignment Algorithm | Yang Cai {Yang Cai Dblpbexfdfjyd}; D. F. Wong {Martin D. F. Wong Dblpwxmartindfwong}
+Constraint Identification for Timing Verification | Joel Grodstein {Joel Grodstein Dblpiaxfigj}; Jengwei Pan {Jengwei Pan Dblpfgxehhg}; William J. Grundmann {William J. Grundmann Dblpjbxcchg}; Bruce Gieseke {Bruce Gieseke Dblpdjxegdj}; Yao-Tsung Yen {Yao-Tsung Yen Dblpcfxbabi}
+Race Detection for Two-Phase Systems | Joel Grodstein {Joel Grodstein Dblpiaxfigj}; Jim Montanaro {Jim Montanaro Dblpfgxgbee}; Susanne Marino {Susanne Marino Dblpagxeijj}
+Timing Constraints for Correct Performance | Habib Youssef {Habib Youssef Dblpdcxgbic}; Eugene Shragowitz {Eugene Shragowitz Dblpfjxefb}
+An Automata-Theoretic Approach to Behavioral Equivalence | Srinivas Devadas {Srinivas Devadas Dblpbexdjhd}; Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}
+Tautology Checking Using Cross-Controllability and Cross-Observability Relations | Eduard Cerny {Eduard Cerny Dblpeexgde}; C. Mauras {C. Mauras Dblpeexbdfb}
+Automatic and Semi-Automatic Verification of Switch-Level Circuits with Temporal Logic and Binary Decision Diagrams | Masahiro Fujita {Masahiro Fujita Dblpfgxbhgi}; Yusuke Matsunaga {Yusuke Matsunaga Dblpjfxfbae}; Takeo Kakuda {Takeo Kakuda Dblpgcxgefb}
+A New Global Router Based on a Flow Model and Linear Assignment | G. Meixner {G. Meixner Dblpbhxgeja}; Ulrich Lauther {Ulrich Lauther Dblpbgxeged}
+A Timing-Driven Global Router for Custom Chip Design | Somchai Prasitjutrakul {Somchai Prasitjutrakul Dblphbxciag}; William J. Kubitz {William J. Kubitz Dblphfxeega}
+Rubber Band Routing and Dynamic Data Representation | Wayne Wei-Ming Dai {Wayne Wei-Ming Dai Dblpdxwwmdai}; Raymond Kong {Raymond Kong Dblpccxbed}; Jeffrey Jue {Jeffrey Jue Dblpcbxbfcj}
+Touch and Cross Router | Kaoru Kawamura {Kaoru Kawamura Dblpjjxecj}; Tatsuya Shindo {Tatsuya Shindo Dblpahxddab}; Toshiyuki Shibuya {Toshiyuki Shibuya Dblphhxgeji}; Hideki Miwatari {Hideki Miwatari Dblpcghxehhh}; Yoshie Ohki {Yoshie Ohki Dblpcghxebid}
+Exploitation of Periodicity in Logic Simulation of Synchronous Circuits | Rahul Razdan {Rahul Razdan Dblpgfxbcbc}; Gabriel P. Bischoff {Gabriel P. Bischoff Dblpfdxgcdf}; Ernst G. Ulrich {Ernst G. Ulrich Dblpjbxecgf}
+SNEL: A Switch-Level Simulator Using Multiple Levels of Functional Abstraction | David T. Blaauw {David T. Blaauw Dblpbxdblaauw}; Robert B. Mueller-Thuns {Robert B. Mueller-Thuns Dblpgbxfjbg}; Daniel G. Saab {Daniel G. Saab Dblpeexfffh}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}; Jacob A. Abraham {Jacob A. Abraham Dblpaxjacobaabraham}
+Optimization of the Parallel Technique for Compiled Unit-Delay Simulation | Peter M. Maurer {Peter M. Maurer Dblpbhxgdaf}
+Fast Switch-Level Fault Simulation Using Functional Fault Modeling | Evstratios Vandris {Evstratios Vandris Dblpbaxddhg}; Gerald E. Sobelman {Gerald E. Sobelman Dblpsxgeraldesobelman}
+An Algorithm for Nearly-Minimal Collapsing of Finite-State Machine Networks | Wayne H. Wolf {Wayne H. Wolf Dblpdhgxgfgg}
+Implicit State Transition Graphs: Applications to Sequential Logic Synthesis and Test | Pranav Ashar {Pranav Ashar Dblpbixciag}; Abhijit Ghosh {Abhijit Ghosh Dblpbhxdjcf}; Srinivas Devadas {Srinivas Devadas Dblpbexdjhd}; A. Richard Newton {A. Richard Newton Dblpnxarichardnewton}
+Minimization of Symbolic Relations | Bill Lin {Bill Lin Dblplxbilllin}; Fabio Somenzi {Fabio Somenzi Dblpgcxfdaa}
+Algorithms for Discrete Function Manipulation | Arvind Srinivasan {Arvind Srinivasan Dblpehxbicgye}; Timothy Kam {Timothy Kam Dblpbhxffba}; Sharad Malik {Sharad Malik Dblphjxgjde}; Robert K. Brayton {Robert K. Brayton Dblpbxrobertkbrayton}
+Floorplanning with Pin Assignment | Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}; Ernest S. Kuh {Ernest S. Kuh Dblpfbxfjah}
+Diffusion - An Analytic Procedure Applied to Macro Cell Placement | Chong-Min Kyung {Chong-Min Kyung Dblpdaxcgib}; Peter V. Kraus {Peter V. Kraus Dblpecxgied}; Dieter A. Mlynski {Dieter A. Mlynski Dblpbjxbibg}
+Floorplanning by Topological Constraint Reduction | Gopalakrishnan Vijayan {Gopalakrishnan Vijayan Dblpjixibb}; Ren-Song Tsay {Ren-Song Tsay Dblpabxgeie}
+Design for Circuit Quality: Yield Maximization, Minimax, and Taguchi Approach | M. A. Styblinski {M. A. Styblinski Dblpbcxfded}
+Computing Parametric Yield Accurately and Efficiently | Linda Milor {Linda Milor Dblpmxlindasmilor}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+Accurate and Efficient Evaluation of Circuit Yield and Yield Gradients | Peter Feldmann {Peter Feldmann Dblphhxbffd}; Stephen W. Director {Stephen W. Director Dblpjbxdbhd}
+A Unified Framework for the Formal Verification of Sequential Circuits | Olivier Coudert {Olivier Coudert Dblpcgxgdgc}; Jean Christophe Madre {Jean Christophe Madre Dblpgaxeage}
+Implicit State Enumeration of Finite State Machines Using BDDs | Hervé J. Touati {Hervé J. Touati Dblpecxiga}; Hamid Savoj {Hamid Savoj Dblpifxfcih}; Bill Lin {Bill Lin Dblplxbilllin}; Robert K. Brayton {Robert K. Brayton Dblpbxrobertkbrayton}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+ATPG Aspects of FSM Verification | Hyunwoo Cho {Hyunwoo Cho Dblpjexjfg}; Gary D. Hachtel {Gary D. Hachtel Dblpcaxghe}; Seh-Woong Jeong {Seh-Woong Jeong Dblpdhxehib}; Bernard Plessier {Bernard Plessier Dblpfdxbfej}; Eric M. Schwarz {Eric M. Schwarz Dblpdexbidg}; Fabio Somenzi {Fabio Somenzi Dblpgcxfdaa}
+FOLM-Planner: A New Floorplanner with a Frame Overlapping Floorplan Model Suitable for SOG (Sea-of-Gates) Type Gate Arrays | Masako Murofushi {Masako Murofushi Dblpjexeeha}; Masaaki Yamada {Masaaki Yamada Dblpfixeiha}; Takashi Mitsuhashi {Takashi Mitsuhashi Dblpihxdhgh}
+Partitioning Algorithms for Layout Synthesis from Register-Transfer Netlists | Allen C.-H. Wu {Allen C.-H. Wu Dblpafxfjae}; Daniel Gajski {Daniel Gajski Dblpgxdanieldgajski}
+A Robust Framework for Hierarchical Floorplanning with Integrated Global Wiring | Thomas Lengauer {Thomas Lengauer Dblplxtlengauer}; Rolf Müller {Rolf Müller Dblpffxdfcj}
+GRCA: A Global Approach for Floorplanning Synthesis in VLSI Macrocell Design | Alexander Herrigel {Alexander Herrigel Dblpchxbaei}
+Mixed-Mode Incremental Simulation and Concurrent Fault Simulation | Yun-Cheng Ju {Yun-Cheng Ju Dblpgaxgeah}; Fred L. Yang {Fred L. Yang Dblpbhxehbg}; Resve A. Saleh {Resve A. Saleh Dblpsxresveasaleh}
+Incorporation of Inductors in Piecewise Approximate Circuit Simulation | Chandramouli Visweswariah {Chandramouli Visweswariah Dblpbdxeea}; Peter Feldmann {Peter Feldmann Dblphhxbffd}; Ronald A. Rohrer {Ronald A. Rohrer Dblpfgxfaab}
+Analysis of VLSI Microconductor Systems by Bi-Level Waveform Relaxation | Rui Wang {Rui Wang Dblpagxccjd}; Omar Wing {Omar Wing Dblpjexcdag}
+Measuring Error Propagation in Waveform Relaxation Algorithms | Charles A. Zukowski {Charles A. Zukowski Dblpbfxdda}; George Gristede {George Gristede Dblpfcxbbed}; Albert E. Ruehli {Albert E. Ruehli Dblpjhxcdcd}
+Extraction of Functional Information from Combinatorial Circuits | M. Ohmura {M. Ohmura Dblphaxdfhi}; Hiroto Yasuura {Hiroto Yasuura Dblpedxebej}; Keikichi Tamaru {Keikichi Tamaru Dblpbbxdief}
+An O(n3logn)-Heuristic for Microcode Bit Optimization | Se-Kyoung Hong {Se-Kyoung Hong Dblpbixb}; In-Cheol Park {In-Cheol Park Dblpehxeghg}; Chong-Min Kyung {Chong-Min Kyung Dblpdaxcgib}
+Optimized Synthesis of Asynchronous Control Circuits from Graph-Theoretic Specifications | Peter Vanbekbergen {Peter Vanbekbergen Dblpafxfdgf}; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Gert Goossens {Gert Goossens Dblpagxchdj}; Hugo De Man {Hugo De Man Dblpaexcdhh}
+High-Level Delay Estimation for Technology-Independent Logic Equations | David E. Wallace {David E. Wallace Dblpgixjig}; Mandalagiri S. Chandrasekhar {Mandalagiri S. Chandrasekhar Dblpdixeiif}
+A High-Packing Density Module Generator for Bipolar Analog LSIs | Yoichi Shiraishi {Yoichi Shiraishi Dblphhxedcg}; Mitsuyuki Kimura {Mitsuyuki Kimura Dblpabxjaj}; Kazuhiko Kobayashi {Kazuhiko Kobayashi Dblphcxcjae}; Tetsuro Hino {Tetsuro Hino Dblphdxefei}; Miki Seriuchi {Miki Seriuchi Dblpbixbgbj}; Manabu Kusaoke {Manabu Kusaoke Dblpaaxdjaf}
+Constraint-Based Channel Routing for Analog and Mixed Analog/Digital Circuits | Umakanta Choudhury {Umakanta Choudhury Dblpjfxghcg}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+A Routing Methodology for Analog Integrated Circuits | Enrico Malavasi {Enrico Malavasi Dblpdgxehfa}; Umakanta Choudhury {Umakanta Choudhury Dblpjfxghcg}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+The Component Sythesis Algorithm: Technology Mapping for Register Transfer Descriptions | Elke A. Rundensteiner {Elke A. Rundensteiner Dblprxearundensteiner}; Daniel Gajski {Daniel Gajski Dblpgxdanieldgajski}; Lubomir Bic {Lubomir Bic Dblpbxlubomirbic}
+MOSP: Module Selection for Pipelined Designs with Multi-Cycle Operations | Rajiv Jain {Rajiv Jain Dblpjfxbcd}
+Partitioning of Functional Models of Synchronous Digital Systems | Rajesh K. Gupta {Rajesh K. Gupta Dblpcbdxjbdiyb}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+Contest: A Fast ATPG Tool for Very Large Combinatorial Circuits | Udo Mahlstedt {Udo Mahlstedt Dblpcbxbdge}; Torsten Grüning {Torsten Grüning Dblpdbxgdae}; Cengiz Özcan {Cengiz Özcan Dblphhxdbdi}; Wilfried Daehn {Wilfried Daehn Dblpajxghcf}
+A Single-State-Transition Fault Model for Sequential Machines | Kwang-Ting Cheng {Kwang-Ting Cheng Dblpcxkwangtingcheng}; Jing-Yang Jou {Jing-Yang Jou Dblpcgxfbbh}
+Mixed-Level Sequential Test Generation Using a Nine-Valued Relaxation Algorithm | Chun-Hung Chen {Chun-Hung Chen Dblphixfggg}; Jacob A. Abraham {Jacob A. Abraham Dblpaxjacobaabraham}
+A Parallel Algorithm for Hierarchical Circuit Extraction | Krishna P. Belkhale {Krishna P. Belkhale Dblpddxbhag}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+A Hierarchical Circuit Extractor Based on New Cell Overlap Analysis | Hirotoshi Sawada {Hirotoshi Sawada Dblpdjxigh}
+XREF/COUPLING: Capacitive Coupling Error Checker | William J. Grundmann {William J. Grundmann Dblpjbxcchg}; Yao-Tsung Yen {Yao-Tsung Yen Dblpcfxbabi}
+Preform: A Process Independent Symbolic Layout System | Jean-Claude Dufourd {Jean-Claude Dufourd Dblpgexbhbd}; Jean-François Naviner {Jean-François Naviner Dblpfgxejd}; Francis Jutand {Francis Jutand Dblpgfxbaai}
+Exploiting the Special Structure of Conflict and Compatibility Graphs in High-Level Synthesis | David Springer {David Springer Dblpgexbbegd}; Donald E. Thomas {Donald E. Thomas Dblptxdonaldethomas}
+A Global Optimization Approach for Architectural Synthesis | Catherine H. Gebotys {Catherine H. Gebotys Dblpaaxdibi}; Mohamed I. Elmasry {Mohamed I. Elmasry Dblpfjxdade}
+SALSA: A New Approach to Scheduling with Timing Constraints | John A. Nestor {John A. Nestor Dblpafxghhj}; Ganesh Krishnamoorthy {Ganesh Krishnamoorthy Dblpbhxfcgb}
+A Hierarchical Approach for Testing Large Circuits | Susana Stoica {Susana Stoica Dblpbgxcaji}
+On the Efficiency of the Transition Fault Model for Delay Faults | Manfred Geilert {Manfred Geilert Dblpcaxdjfe}; Jürgen Alt {Jürgen Alt Dblpdjxfbeb}; Michael Zimmermann {Michael Zimmermann Dblpfexfejd}
+Evaluation and Synthesis of Self-Monitoring State Machines | Scott H. Robinson {Scott H. Robinson Dblpgexgbfh}; John Paul Shen {John Paul Shen Dblpjjxbehh}
+QUIETEST: A Quiescent Current Testing Methodology for Detecting Leakage Faults | Weiwei Mao {Weiwei Mao Dblpabxfgcf}; Ravi K. Gulati {Ravi K. Gulati Dblpejxdbdb}; Deepak K. Goel {Deepak K. Goel Dblpbcxjif}; Michael D. Ciletti {Michael D. Ciletti Dblpadxgceb}
+CADICS - Cyclic Analog-to-Digital Converter Synthesis | Gani Jusuf {Gani Jusuf Dblpffxcadf}; Paul R. Gray {Paul R. Gray Dblpgaxijj}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+A Usable Circuit Optimizer for Designers | Dale E. Hocevar {Dale E. Hocevar Dblpbaxefcc}; Rajeev Arora {Rajeev Arora Dblpeexfbja}; Uttiya Dasgupta {Uttiya Dasgupta Dblpjaxbjeg}; Sattam Dasgupta {Sattam Dasgupta Dblpjfxcgaf}; Nagaraj Subramanyam {Nagaraj Subramanyam Dblpdjxeggd}; Sham Kashyap {Sham Kashyap Dblpahxbidc}
+Optimal Test Set Design for Analog Circuits | Linda Milor {Linda Milor Dblpmxlindasmilor}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+Feedback-Driven Datapath Optimization in Fasolt | David Knapp {David Knapp Dblpafxgbf}
+Automatic High Level Syntesis of Partitioned Busses | Christian Ewering {Christian Ewering Dblpdjxfcde}
+Data Path Construction and Refinement | Fur-Shing Tsai {Fur-Shing Tsai Dblpjixedgj}; Yu-Chin Hsu {Yu-Chin Hsu Dblpjhxcjaj}
+Partial Scan by Use of Empirical Testability | Kee Sup Kim {Kee Sup Kim Dblpfgxejeg}; Charles R. Kime {Charles R. Kime Dblpeexdgii}
+Test Vector Minimization During Logic Synthesis | Tsu-Wei Ku {Tsu-Wei Ku Dblpbfxffja}; Wei-Kong Chia {Wei-Kong Chia Dblpaixcddh}
+On Determining Scan Flip-Flops in Partial-Scan Designs | Dong-Ho Lee {Dong-Ho Lee Dblpgjxdjgc}; Sudhakar M. Reddy {Sudhakar M. Reddy Dblprxsudhakarmreddy}
+A Fast Algorithm for Performance-Driven Placement | Michael A. B. Jackson {Michael A. B. Jackson Dblpgdxfgj}; Arvind Srinivasan {Arvind Srinivasan Dblpehxbicgye}; Ernest S. Kuh {Ernest S. Kuh Dblpfbxfjah}
+Congestion-Driven Placement Using a New Multi-Partitioning Heuristic | Stefan Mayrhofer {Stefan Mayrhofer Dblpffxejfd}; Ulrich Lauther {Ulrich Lauther Dblpbgxeged}
+New Algorithms for the Placement and Routing of Macro Cells | William Swartz {William Swartz Dblpcjxeehg}; Carl Sechen {Carl Sechen Dblpghxbajh}
+VLSI Placement Using Uncertain Costs | Cheryl Harkness {Cheryl Harkness Dblpaaxeedi}; Daniel P. Lopresti {Daniel P. Lopresti Dblplxdanielplopresti}
+Distributed Methodology Management for Design-in-the-Large | Wayne Allen {Wayne Allen Dblpfexdeej}; Douglas Rosenthal {Douglas Rosenthal Dblpjixcggc}; Kenneth W. Fiduk {Kenneth W. Fiduk Dblpjhxfhei}
+Knowledge Based Design Flow Management | Felix Bretschneider {Felix Bretschneider Dblphhxdbag}; Christa Kopf {Christa Kopf Dblpcbxbcge}; Helmut Lagger {Helmut Lagger Dblphdxcbjh}; Arding Hsu {Arding Hsu Dblpdcxeegf}; Elizabeth Wei {Elizabeth Wei Dblphcxjab}
+A CAD Process Scheduling Technique | Toshiaki Miyazaki {Toshiaki Miyazaki Dblpeixdgg}; Tamio Hoshino {Tamio Hoshino Dblphdxedch}; Makoto Endo {Makoto Endo Dblpfcxeidd}
+A History Model for Managing the VLSI Design Process | Tzi-cker Chiueh {Tzi-cker Chiueh Dblpcxtcchiueh}; Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}
+On the Diagnostic Resolution of Signature Analysis | Janusz Rajski {Janusz Rajski Dblpfdxgfff}; Jerzy Tyszer {Jerzy Tyszer Dblpbbxcdac}; Babak Salimi {Babak Salimi Dblpbbxgeeg}
+Computing the Error Escape Probability in Count-Based Compaction Schemes | André Ivanov {André Ivanov Dblpixandreivanov}; Yervant Zorian {Yervant Zorian Dblpaixdjhc}
+Partial Detectability Profiles | Paul G. Ryan {Paul G. Ryan Dblpicxbjjh}; W. Kent Fuchs {W. Kent Fuchs Dblpfxwkentfuchs}
+A Routing System for Mixed A/D Standard Cell LSIs | Ikuo Harada {Ikuo Harada Dblpcaxceie}; Hitoshi Kitazawa {Hitoshi Kitazawa Dblpdhxcacg}; Takao Kaneko {Takao Kaneko Dblphjxbffi}
+A Detailed Router for Field-Programmable Gate Arrays | Stephen Brown {Stephen Dean Brown Dblpbxstephendeanbrown}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}; Zvonko G. Vranesic {Zvonko G. Vranesic Dblpvxzvonkogvranesic}
+Three-Dimensional Routing for Multilayer Ceramic Printed Circuit Boards | Akihiko Hanafusa {Akihiko Hanafusa Dblphjxgba}; Yasuhiro Yamashita {Yasuhiro Yamashita Dblphaxdbga}; Mitsuru Yasuda {Mitsuru Yasuda Dblpeaxdihi}
+Simulating Electromagnetic Radiation of Printed Circuit Boards | Hansruedi Heeb {Hansruedi Heeb Dblpjcxefjf}; Albert E. Ruehli {Albert E. Ruehli Dblpjhxcdcd}; J. Janak {J. Janak Dblpajxcj}; Shahrokh Daijavad {Shahrokh Daijavad Dblpbbxbeh}
+SIMCURRENT: An Efficient Program for the Estimation of the Current Flow of Complex CMOS Circuits | Ulrich Jagau {Ulrich Jagau Dblpbjxcifa}
+An Integrated Hot-Carrier Degradation Simulator for VLSI Reliability Analysis | Yusuf Leblebici {Yusuf Leblebici Dblplxyusufleblebici}; Sung-Mo Kang {Sung-Mo Kang Dblpfhxcdib}
+Multi-Level Logic Minimization Across Latch Boundaries | Yusuke Matsunaga {Yusuke Matsunaga Dblpjfxfbae}; Masahiro Fujita {Masahiro Fujita Dblpfgxbhgi}; Takeo Kakuda {Takeo Kakuda Dblpgcxgefb}
+Performance Optimization of Pipelined Circuits | Sharad Malik {Sharad Malik Dblphjxgjde}; Kanwar Jit Singh {Kanwar Jit Singh Dblpdgxgfic}; Robert K. Brayton {Robert K. Brayton Dblpbxrobertkbrayton}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+Don't Care Minimization of Multi-Level Sequential Logic Networks | Bill Lin {Bill Lin Dblplxbilllin}; Hervé J. Touati {Hervé J. Touati Dblpecxiga}; A. Richard Newton {A. Richard Newton Dblpnxarichardnewton}
+A Clock Net Reassignment Algorithm Usign Voronoi Diagram | Masato Edahiro {Masato Edahiro Dblpbcxbdcb}
+An Exact Algorithm for Single-Layer Wire-Length Minimization | Jan-Ming Ho {Jan-Ming Ho Dblpijxbdfa}; Majid Sarrafzadeh {Majid Sarrafzadeh Dblpsxmajidsarrafzadeh}; Atsushi Suzuki {Atsushi Suzuki Dblpjfxbcf}
+A New Class of Steiner Trees Heuristics with Good Performance: The Iterated 1-Steiner-Approach | Andrew B. Kahng {Andrew B. Kahng Dblpkxandrewbkahng}; Gabriel Robins {Gabriel Robins Dblpiixihf}
+Rectilinear Steiner Tree Construction by Local and Global Refinement | Ting-Hai Chao {Ting-Hai Chao Dblpgbxdifi}; Yu-Chin Hsu {Yu-Chin Hsu Dblpjhxcjaj}
+Circuit Simulation Algorithms on a Distributed Memory Multiprocessor System | John A. Trotter {John A. Trotter Dblpbexcc}; Prathima Agrawal {Prathima Agrawal Dblpgfxgabi}
+Parallel Simulation Algorithms for Grid-Based Analog Signal Processors | Luís Miguel Silveira {Luís Miguel Silveira Dblpsxluismiguelsilveira}; Andrew Lumsdaine {Andrew Lumsdaine Dblpbdxfgg}; Jacob White {Jacob K. White Dblpwxjacobkwhite}
+A Parallel Block-Diagonal Preconditioned Conjugate-Gradient Solution Algorithm for Circuit and Device Simulations | Kartikeya Mayaram {Kartikeya Mayaram Dblphaxeaie}; Ping Yang {Ping Yang Dblpigxchbbyb}; Jue-Hsien Chern {Jue-Hsien Chern Dblphgxcdbb}; Richard Burch {Richard Burch Dblpecxefdg}; Lawrence A. Arledge Jr. {Lawrence A. Arledge Jr. Dblpfgxgjhh}; Paul F. Cox {Paul F. Cox Dblpehxgigj}
+Fast Overlapped Scattered Array Storage Schemes for Sparse Matrices | John A. Trotter {John A. Trotter Dblpbexcc}; Prathima Agrawal {Prathima Agrawal Dblpgfxgabi}
+Testability-Preserving Circuit Transformations | Michael J. Bryan {Michael J. Bryan Dblpgdxfcea}; Srinivas Devadas {Srinivas Devadas Dblpbexdjhd}; Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}
+Timing Optimization with Testability Considerations | Alexander Saldanha {Alexander Saldanha Dblpbjxdcg}; Robert K. Brayton {Robert K. Brayton Dblpbxrobertkbrayton}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}; Kwang-Ting Cheng {Kwang-Ting Cheng Dblpcxkwangtingcheng}
+Efficient Automatic Diagnosis of Digital Circuits | Heh-Tyan Liaw {Heh-Tyan Liaw Dblpfhxcfbj}; Jia-Horng Tsaih {Jia-Horng Tsaih Dblpecxffja}; Chen-Shang Lin {Chen-Shang Lin Dblpccxdfhh}
+An Algorithm for Locating Logic Design Errors | Masahiro Tomita {Masahiro Tomita Dblphjxdgji}; Hong-Hai Jiang {Hong-Hai Jiang Dblpeixgegb}; Tamotsu Yamamoto {Tamotsu Yamamoto Dblpfgxebdf}; Yoshihiro Hayashi {Yoshihiro Hayashi Dblphixfhba}
+Logic Compilation from Graphical Dependency Notation | Jukka Lahti {Jukka Lahti Dblpfaxggfb}; Jorma Kivelä {Jorma Kivelä Dblpghxfabj}
+HS: A Hierarchical Search Package for CAD Data | Nishit P. Parikh {Nishit P. Parikh Dblpcexedia}; Chi-Yuan Lo {Chi-Yuan Lo Dblphhxgjhe}; Anoop Singhal {Anoop Singhal Dblpfhxbdic}; Kwok W. Wu {Kwok W. Wu Dblpiaxfgjd}
+A Data Flow Based Architecture for CAD Frameworks | Peter van den Hamer {Peter van den Hamer Dblpefxibf}; Menno Treffers {Menno Treffers Dblpcexdgbh}
+An Algebra for Switch-Level Simulation | Ibrahim N. Hajj {Ibrahim N. Hajj Dblpcixdjef}
+A New Method for Assigning Signal Flow Directions to MOS Transistors | Kuen-Jong Lee {Kuen-Jong Lee Dblpgjxbcfa}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivguptayc}; Melvin A. Breuer {Melvin A. Breuer Dblpbxmelvinabreuer}
+Logic Simulation and Parallel Processing | Vishwani D. Agrawal {Vishwani D. Agrawal Dblpfjxcief}; Srimat T. Chakradhar {Srimat T. Chakradhar Dblpcixdhjj}
+Observability Don't Care Sets and Boolean Relations | Maurizio Damiani {Maurizio Damiani Dblpchxbgag}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+PHIFACT, a Boolean Preprocessor for Multi-Level Logic Synthesis | F. Crowet {F. Crowet Dblpggxcbgg}; Marc Davio {Marc Davio Dblpajxfbeh}; C. Dierieck {C. Dierieck Dblpfjxfajd}; J. Durieu {J. Durieu Dblpgdxfihb}; G. Louis {G. Louis Dblpdixfci}; Chantal Ykman-Couvreur {Chantal Ykman-Couvreur Dblpfhxfjij}
+A Method for Concurrent Decomposition and Factorization of Boolean Expressions | Jagadeesh Vasudevamurthy {Jagadeesh Vasudevamurthy Dblpedxeaac}; Janusz Rajski {Janusz Rajski Dblpfdxgfff}
+A Two-Level Two-Way Partitioning Algorithm | Yen-Chuen Wei {Yen-Chuen Wei Dblpjixddhi}; Chung-Kuan Cheng {Chung-Kuan Cheng Dblpcxchungkuancheng}
+Finding Clusters in VLSI Circuits | Jörn Garbers {Jörn Garbers Dblpjbxcbec}; Hans Jürgen Prömel {Hans Jürgen Prömel Dblpibxbhcd}; Angelika Steger {Angelika Steger Dblpsxangelikasteger}
+Optimal Orientations of Transistor Chains | T. W. Her {T. W. Her Dblpiaxeffj}; D. F. Wong {Martin D. F. Wong Dblpwxmartindfwong}; T. H. Freeman {T. H. Freeman Dblpbdxeicj}
+A New Template Based Approach to Module Generation | John Conway {John Conway Dblphfxbjd}; Gerard F. M. Beenker {Gerard F. M. Beenker Dblpjjxbjic}
+AWEsim: A Program for the Efficient Analysis of Linear(ized) Circuits | Xiaoli Huang {Xiaoli Huang Dblpaaxddeg}; Vivek Raghavan {Vivek Raghavan Dblpdjxfdce}; Ronald A. Rohrer {Ronald A. Rohrer Dblpfgxfaab}
+Efficient Pole Zero Sensitivity Calculation in AWE | John Y. Lee {John Y. Lee Dblpefxcdd}; Xiaoli Huang {Xiaoli Huang Dblpaaxddeg}; Ronald A. Rohrer {Ronald A. Rohrer Dblpfgxfaab}
+Analysis of High-Speed VLSI Interconnects Using the Asymptotic Waveform Evaluation Technique | Tak K. Tang {Tak K. Tang Dblpfcxcdgf}; Michel S. Nakhla {Michel S. Nakhla Dblpfgxeade}
+DC Parameterized Piecewise-Function Transistor Models for Bipolar and MOS Logic Stage Delay Evaluation | Douglas R. Holberg {Douglas R. Holberg Dblpghxbcg}; Santanu Dutta {Santanu Dutta Dblpdexceii}; Lawrence T. Pillage {Lawrence T. Pileggi Dblppxlawrencetpileggi}
+check Tc and min Tc: Timing Verification and Optimal Clocking of Synchronous Digtal Circuits | Karem A. Sakallah {Karem A. Sakallah Dblpdexfdhe}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}; Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}
+A Framework Environment for Logic Design Support System | Kaname Kuroki {Kaname Kuroki Dblpedxfgaj}; Nobuyoshi Nomizu {Nobuyoshi Nomizu Dblphjxgdfd}; Shigenobu Suzuki {Shigenobu Suzuki Dblpacxeaia}; Kazutoshi Takahashi {Kazutoshi Takahashi Dblpifxbfch}
+MIS-MV: Optimization of Multi-Level Logic with Multiple-Valued Inputs | Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}; Sharad Malik {Sharad Malik Dblphjxgjde}; Robert K. Brayton {Robert K. Brayton Dblpbxrobertkbrayton}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+Multi-Level Optimization for Large Scale ASICS | Akira Nagoya {Akira Nagoya Dblpcbxgbcd}; Yukihiro Nakamura {Yukihiro Nakamura Dblpjfxgddd}; Kiyoshi Oguri {Kiyoshi Oguri Dblpcbxggcd}; Ryo Nomura {Ryo Nomura Dblpidxefhf}
