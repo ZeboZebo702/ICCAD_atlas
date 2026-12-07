@@ -18,9 +18,9 @@ intro: >-
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the papers of ICCAD 1982-1987 (printed digests only) and of ICCAD 2026 (not in dblp yet),
-  and sessions and session chairs. Papers that dblp misses (8, found by comparing every year with Crossref)
-  are added.
+  Not complete yet: the papers of ICCAD 1982-1987 (printed digests only), and sessions and session chairs
+  before 2026. ICCAD 2026 comes from the conference programme (it is not in dblp yet). Papers that dblp
+  misses (8, found by comparing every year with Crossref) are added.
 talks_note: >-
   Panels, keynotes and tutorials (from dblp and from the front pages of the 1994 and 2004 proceedings) are
   shown with a label and counted apart from the papers;
