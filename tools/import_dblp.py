@@ -58,6 +58,18 @@ def fold(s):
     return "".join(c for c in s if not unicodedata.combining(c)).lower()
 
 
+def given_words(name):
+    words = re.findall(r"[^\s.]+", fold(SUFFIX.sub("", name)).replace("-", " "))
+    return words[:-1]
+
+
+def compatible(printed, spelling):
+    """First given names do not contradict: "H. Tian" fits "Huinan Tian", "Hongzheng Tian" does not
+    (middle initials are often misprinted, so they are not compared)."""
+    a, b = (given_words(printed) or [""])[0], (given_words(spelling) or [""])[0]
+    return not a or not b or (a[0] == b[0] and (len(a) == 1 or len(b) == 1 or a == b))
+
+
 def name_keys(name):
     """Keys to find a printed name among the dblp people: the full name, then surname + all initials,
     then surname + first initial ("L.T. Pillage" -> pillage|lt, pillage|l)."""
@@ -146,7 +158,9 @@ def main():
         for nm in names.split(";"):
             # only people with an ICCAD paper within 6 years of this one, so that "S. Kong" of 2004
             # is not taken for a namesake of 2020
-            near = lambda pids: {q for q in pids if any(abs(y - year) <= 6 for y in years_of[q])}
+            # and only people whose given names do not contradict the printed ones
+            near = lambda pids: {q for q in pids if any(abs(y - year) <= 6 for y in years_of[q])
+                                 and any(compatible(nm, sp) for sp in spellings[q])}
             hits = next((near(index[k]) for k in name_keys(nm) if near(index.get(k, ()))), set())
             if len(hits) == 1:
                 pid = next(iter(hits))
