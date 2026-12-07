@@ -17,7 +17,7 @@
 - {n: 1, year: 1982, dates: "", place: "", web: "", program: "", checked: false}
 - {n: 2, year: 1983, dates: "September 12-15, 1983", place: "Santa Clara, CA, USA", web: "https://catalog.hathitrust.org/Record/010517577", program: "", checked: true}
 - {n: 3, year: 1984, dates: "November 12-15, 1984", place: "Santa Clara, CA, USA", web: "https://catalog.hathitrust.org/Record/009672300", program: "", checked: true}
-- {n: 4, year: 1985, dates: "", place: "Santa Clara, CA, USA", web: "https://catalog.hathitrust.org/Record/009672300", program: "", checked: false}
+- {n: 4, year: 1985, dates: "November 18-21, 1985", place: "Santa Clara, CA, USA", web: "https://catalog.hathitrust.org/Record/009672304", program: "", checked: true}
 - {n: 5, year: 1986, dates: "", place: "Santa Clara, CA, USA", web: "https://catalog.hathitrust.org/Record/009672300", program: "", checked: false}
 - {n: 6, year: 1987, dates: "November 9-12, 1987", place: "Santa Clara, CA, USA", web: "https://catalog.hathitrust.org/Record/009672689", program: "", checked: true}
 - {n: 7, year: 1988, dates: "November 7-10, 1988", place: "Santa Clara, CA, USA", web: "https://dblp.org/db/conf/iccad/", program: "iccad1988.txt", checked: true}
