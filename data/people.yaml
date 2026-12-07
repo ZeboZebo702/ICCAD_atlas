@@ -10,7 +10,54 @@
 #
 # confidence: high / medium / low.  evidence: what we checked, in one line.
 
-same: []
+same:
+  # Names printed without a dblp id (speakers, chairs, papers found only in Crossref or the programme)
+  # that are surely one dblp person of ICCAD: same surname and first name, and a shared co-author or
+  # no namesake in dblp (common short names like 'Wei Chen' are left apart). Found 2026-12-07.
+  - {ids: [name:sung-kyu-lim-dblpfixccdf, name:sung-kyu-lim], confidence: high, evidence: "printed 'Sung Kyu Lim' without a dblp id; 2 shared co-authors with Sung Kyu Lim"}
+  - {ids: [name:andrew-b-kahng-dblpkxandrewbkahng, name:andrew-kahng], confidence: high, evidence: "printed 'Andrew Kahng' without a dblp id; 2 shared co-authors with Andrew B. Kahng"}
+  - {ids: [name:evangeline-f-y-young-dblpyxefyyoung, name:evangeline-f-y-young], confidence: high, evidence: "printed 'Evangeline F.Y. Young' without a dblp id; 3 shared co-authors with Evangeline F. Y. Young"}
+  - {ids: [name:abeer-matar-a-almalky-dblpdecxeeei, name:abeer-matar-a-almalky], confidence: high, evidence: "printed 'Abeer Matar A Almalky' without a dblp id; 2 shared co-authors with Abeer Matar A. Almalky"}
+  - {ids: [name:chris-h-kim-dblpdbxeece, name:chris-h-kim], confidence: high, evidence: "printed 'Chris H. Kim' without a dblp id; 1 shared co-author with Chris H. Kim"}
+  - {ids: [name:mehdi-b-tahoori-dblpffxdfij, name:mehdi-b-tahoori], confidence: high, evidence: "printed 'MEHDI B TAHOORI' without a dblp id; 2 shared co-authors with Mehdi Baradaran Tahoori"}
+  - {ids: [name:martin-d-f-wong-dblpwxmartindfwong, name:martin-d-f-wong], confidence: high, evidence: "printed 'Martin D.F. Wong' without a dblp id; 1 shared co-author with Martin D. F. Wong"}
+  - {ids: [name:wai-shing-luk-dblpajxdjhd, name:wai-shing-luk], confidence: medium, evidence: "printed 'Wai-Shing Luk' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:saion-k-roy-dblpdcaxiach, name:saion-roy], confidence: medium, evidence: "printed 'Saion Kumar Roy' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:cho-w-moon-dblpgixecad, name:cho-moon], confidence: medium, evidence: "printed 'Cho Moon' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:david-g-chinnery-dblpaexgehi, name:david-chinnery], confidence: medium, evidence: "printed 'David Chinnery' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:david-novo-dblpihxedfa, name:david-novo], confidence: medium, evidence: "printed 'David Novo' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:david-z-pan-dblppxdavidzhigangpan, name:david-pan], confidence: high, evidence: "printed 'David Pan' without a dblp id; 2 shared co-authors with David Z. Pan"}
+  - {ids: [name:deepashree-sengupta-dblpbecxabcf, name:deepashree-sengupta], confidence: medium, evidence: "printed 'Deepashree Sengupta' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:fadi-j-kurdahi-dblpbjxfbbf, name:fadi-kurdahi], confidence: medium, evidence: "printed 'Fadi Kurdahi' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:florian-enescu-dblpgaxceig, name:florian-enescu], confidence: medium, evidence: "printed 'Florian Enescu' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:francky-catthoor-dblpgbxddac, name:francky-catthoor], confidence: medium, evidence: "printed 'Francky Catthoor' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:gung-yu-pan-dblpbecxabgb, name:gung-yu-pan], confidence: medium, evidence: "printed 'Gung-Yu Pan' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:jie-hong-r-jiang-dblpbdxcgcc, name:jie-hong-jiang], confidence: high, evidence: "printed 'Jie-Hong Jiang' without a dblp id; 3 shared co-authors with Jie-Hong R. Jiang"}
+  - {ids: [name:joel-s-emer-dblphdxccdb, name:joel-emer], confidence: high, evidence: "printed 'Joel Emer' without a dblp id; 1 shared co-author with Joel S. Emer"}
+  - {ids: [name:karl-ming-him-lai-dblpdidxfcch, name:karl-m-h-lai], confidence: high, evidence: "printed 'Karl M.H. Lai' without a dblp id; 5 shared co-authors with Karl Ming Him Lai"}
+  - {ids: [name:kimia-zamiri-azar-dblpcbcxjbfe, name:kimia-azar], confidence: high, evidence: "printed 'Kimia Azar' without a dblp id; 1 shared co-author with Kimia Zamiri Azar"}
+  - {ids: [name:pascal-nouet-dblpacxeff, name:pascal-nouet], confidence: medium, evidence: "printed 'Pascal Nouet' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:pingqiang-zhou-dblpfexeaeg, name:pingqiang-zhou], confidence: medium, evidence: "printed 'Pingqiang Zhou' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:po-chun-huang-dblpedxbeig, name:po-chun-huang], confidence: high, evidence: "printed 'Po-Chun Huang' without a dblp id; 1 shared co-author with Po-Chun Huang"}
+  - {ids: [name:priyank-kalla-dblpcaxehfj, name:priyank-kalla], confidence: medium, evidence: "printed 'Priyank Kalla' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:ronald-g-dreslinski-dblpidxbgbd, name:ronald-dreslinski], confidence: medium, evidence: "printed 'Ronald Dreslinski' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:sudarshan-k-srinivasan-dblphaxgaab, name:sudarshan-srinivasan], confidence: medium, evidence: "printed 'Sudarshan Srinivasan' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:susmita-sur-kolay-dblpgixgabf, name:susmita-sur-kolay], confidence: medium, evidence: "printed 'Susmita Sur-Kolay' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:taemin-kim-dblpigxjdi, name:taemin-kim], confidence: medium, evidence: "printed 'Taemin Kim' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:walker-j-turner-dblpbhfxjbgd, name:walker-turner], confidence: medium, evidence: "printed 'Walker Turner' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:wim-dehaene-dblpfgxfefa, name:wim-dehaene], confidence: medium, evidence: "printed 'Wim Dehaene' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:xueyang-wang-dblpbdaxbdia, name:xueyang-wang], confidence: medium, evidence: "printed 'Xueyang Wang' without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:yang-katie-zhao-dblpfaxcaicybd, name:yang-zhao], confidence: high, evidence: "printed 'Yang (Katie) Zhao' without a dblp id; 2 shared co-authors with Yang Katie Zhao"}
+  - {ids: [name:yingyan-lin-dblpbcaxgjib, name:yingyan-lin], confidence: high, evidence: "printed 'Yingyan (Celine) Lin' without a dblp id; 3 shared co-authors with Yingyan Lin"}
+  - {ids: [name:naehyuck-chang-dblpiexfgde, name:naehyuck-chang], confidence: high, evidence: "speaker or chair 'Naehyuck Chang' printed without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:paul-d-franzon-dblpfxpauldfranzon, name:paul-franzon], confidence: high, evidence: "speaker or chair 'Paul Franzon' printed without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:ben-gu-dblpbdjxcejg, name:ben-gu], confidence: high, evidence: "speaker or chair 'Ben Gu' printed without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:nagu-r-dhanwada-dblpeexfegg, name:nagu-dhanwada], confidence: high, evidence: "speaker or chair 'Nagu Dhanwada' printed without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:patrick-h-madden-dblpgbxdhhi, name:patrick-madden], confidence: high, evidence: "speaker or chair 'Patrick Madden' printed without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:pratyush-kamal-dblpbfexdaad, name:pratyush-kamal], confidence: high, evidence: "speaker or chair 'Pratyush Kamal' printed without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:vaughn-betz-dblphgxbfda, name:vaughn-betz], confidence: high, evidence: "speaker or chair 'Vaughn Betz' printed without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:vivek-tiwari-dblpbfxdcid, name:vivek-tiwari], confidence: high, evidence: "speaker or chair 'Vivek Tiwari' printed without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
+  - {ids: [name:zhiyu-zeng-dblpibxjc, name:zhiyu-zeng], confidence: high, evidence: "speaker or chair 'Zhiyu Zeng' printed without a dblp id; the only ICCAD author with this name, and dblp has no namesake"}
 different: []
 
 info:

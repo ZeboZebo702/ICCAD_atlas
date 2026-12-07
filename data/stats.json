@@ -12,15 +12,15 @@
  },
  "sessions": 74,
  "sessions_with_chairs": 74,
- "authors": 10507,
- "people_without_paper": 61,
- "coauthor_links": 35869,
- "groups": 551,
- "largest_group": 8383,
+ "authors": 10472,
+ "people_without_paper": 52,
+ "coauthor_links": 35834,
+ "groups": 540,
+ "largest_group": 8411,
  "single_people": 85,
  "confidence": {
-  "high": 10506,
-  "medium": 62,
+  "high": 10452,
+  "medium": 72,
   "low": 0
  },
  "ambiguous_initials": 0
